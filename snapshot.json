@@ -1,0 +1,4988 @@
+{
+ "time": "2026-12-04T17:55:00+01:00",
+ "day": "2026-12-04",
+ "market_pct": 0.381,
+ "monitored": 500,
+ "quotes": [
+  {
+   "ticker": "SREN.SW",
+   "price": 143.8,
+   "prev_close": 152.6,
+   "pct": -5.767,
+   "low_pct": -7.11,
+   "rel": -6.148,
+   "vol_ratio": 2.48,
+   "dividend": null
+  },
+  {
+   "ticker": "PRY.MI",
+   "price": 106.85,
+   "prev_close": 111.2,
+   "pct": -3.912,
+   "low_pct": -4.451,
+   "rel": -4.293,
+   "vol_ratio": 0.97,
+   "dividend": null
+  },
+  {
+   "ticker": "DIE.BR",
+   "price": 175.9,
+   "prev_close": 182.6,
+   "pct": -3.669,
+   "low_pct": -5.696,
+   "rel": -4.05,
+   "vol_ratio": 2.47,
+   "dividend": null
+  },
+  {
+   "ticker": "AEP.L",
+   "price": 151.8,
+   "prev_close": 157.4,
+   "pct": -3.558,
+   "low_pct": -4.066,
+   "rel": -3.939,
+   "vol_ratio": 0.76,
+   "dividend": null
+  },
+  {
+   "ticker": "ACS.MC",
+   "price": 85.3,
+   "prev_close": 87.9,
+   "pct": -2.958,
+   "low_pct": -2.958,
+   "rel": -3.339,
+   "vol_ratio": 0.72,
+   "dividend": null
+  },
+  {
+   "ticker": "CLN.SW",
+   "price": 10.38,
+   "prev_close": 10.69,
+   "pct": -2.9,
+   "low_pct": -3.274,
+   "rel": -3.281,
+   "vol_ratio": 0.89,
+   "dividend": null
+  },
+  {
+   "ticker": "RXL.PA",
+   "price": 33.88,
+   "prev_close": 34.87,
+   "pct": -2.839,
+   "low_pct": -4.474,
+   "rel": -3.22,
+   "vol_ratio": 0.8,
+   "dividend": null
+  },
+  {
+   "ticker": "SU.PA",
+   "price": 231.3,
+   "prev_close": 237.9,
+   "pct": -2.774,
+   "low_pct": -3.426,
+   "rel": -3.155,
+   "vol_ratio": 0.78,
+   "dividend": null
+  },
+  {
+   "ticker": "ABN.AS",
+   "price": 38.73,
+   "prev_close": 39.81,
+   "pct": -2.713,
+   "low_pct": -2.713,
+   "rel": -3.094,
+   "vol_ratio": 1.19,
+   "dividend": null
+  },
+  {
+   "ticker": "CFR.SW",
+   "price": 177.1,
+   "prev_close": 181.65,
+   "pct": -2.505,
+   "low_pct": -2.587,
+   "rel": -2.886,
+   "vol_ratio": 0.74,
+   "dividend": null
+  },
+  {
+   "ticker": "MKS.L",
+   "price": 432.0,
+   "prev_close": 443.0,
+   "pct": -2.483,
+   "low_pct": -3.273,
+   "rel": -2.864,
+   "vol_ratio": 0.84,
+   "dividend": null
+  },
+  {
+   "ticker": "HLMA.L",
+   "price": 3632.0,
+   "prev_close": 3724.0,
+   "pct": -2.47,
+   "low_pct": -4.082,
+   "rel": -2.852,
+   "vol_ratio": 0.69,
+   "dividend": null
+  },
+  {
+   "ticker": "ATCO-A.ST",
+   "price": 194.4,
+   "prev_close": 199.0,
+   "pct": -2.312,
+   "low_pct": -3.291,
+   "rel": -2.693,
+   "vol_ratio": 0.98,
+   "dividend": null
+  },
+  {
+   "ticker": "MGAM.L",
+   "price": 263.0,
+   "prev_close": 269.0,
+   "pct": -2.23,
+   "low_pct": -3.16,
+   "rel": -2.612,
+   "vol_ratio": 0.5,
+   "dividend": null
+  },
+  {
+   "ticker": "WRT1V.HE",
+   "price": 25.79,
+   "prev_close": 26.37,
+   "pct": -2.199,
+   "low_pct": -3.716,
+   "rel": -2.581,
+   "vol_ratio": 0.91,
+   "dividend": null
+  },
+  {
+   "ticker": "EBS.VI",
+   "price": 107.5,
+   "prev_close": 109.9,
+   "pct": -2.184,
+   "low_pct": -2.184,
+   "rel": -2.565,
+   "vol_ratio": 1.06,
+   "dividend": null
+  },
+  {
+   "ticker": "ACKB.BR",
+   "price": 257.6,
+   "prev_close": 263.2,
+   "pct": -2.128,
+   "low_pct": -2.964,
+   "rel": -2.509,
+   "vol_ratio": 1.24,
+   "dividend": null
+  },
+  {
+   "ticker": "BCP.LS",
+   "price": 1.0625,
+   "prev_close": 1.0845,
+   "pct": -2.029,
+   "low_pct": -2.029,
+   "rel": -2.41,
+   "vol_ratio": 0.85,
+   "dividend": null
+  },
+  {
+   "ticker": "EDPR.LS",
+   "price": 13.88,
+   "prev_close": 14.16,
+   "pct": -1.977,
+   "low_pct": -2.331,
+   "rel": -2.359,
+   "vol_ratio": 0.9,
+   "dividend": null
+  },
+  {
+   "ticker": "FER.MC",
+   "price": 56.7,
+   "prev_close": 57.84,
+   "pct": -1.971,
+   "low_pct": -1.971,
+   "rel": -2.352,
+   "vol_ratio": 0.44,
+   "dividend": null
+  },
+  {
+   "ticker": "STAN.L",
+   "price": 1967.0,
+   "prev_close": 2006.0,
+   "pct": -1.944,
+   "low_pct": -2.841,
+   "rel": -2.325,
+   "vol_ratio": 0.91,
+   "dividend": null
+  },
+  {
+   "ticker": "RSW.L",
+   "price": 4748.0,
+   "prev_close": 4842.0,
+   "pct": -1.941,
+   "low_pct": -2.767,
+   "rel": -2.323,
+   "vol_ratio": 1.24,
+   "dividend": null
+  },
+  {
+   "ticker": "KBC.BR",
+   "price": 109.4,
+   "prev_close": 111.55,
+   "pct": -1.927,
+   "low_pct": -1.972,
+   "rel": -2.309,
+   "vol_ratio": 1.04,
+   "dividend": null
+  },
+  {
+   "ticker": "HM-B.ST",
+   "price": 180.2,
+   "prev_close": 183.7,
+   "pct": -1.905,
+   "low_pct": -2.069,
+   "rel": -2.286,
+   "vol_ratio": 0.74,
+   "dividend": null
+  },
+  {
+   "ticker": "SAN.MC",
+   "price": 10.644,
+   "prev_close": 10.846,
+   "pct": -1.862,
+   "low_pct": -1.899,
+   "rel": -2.244,
+   "vol_ratio": 0.91,
+   "dividend": null
+  },
+  {
+   "ticker": "LR.PA",
+   "price": 132.55,
+   "prev_close": 135.05,
+   "pct": -1.851,
+   "low_pct": -3.887,
+   "rel": -2.232,
+   "vol_ratio": 0.9,
+   "dividend": null
+  },
+  {
+   "ticker": "SKF-B.ST",
+   "price": 260.7,
+   "prev_close": 265.6,
+   "pct": -1.845,
+   "low_pct": -2.636,
+   "rel": -2.226,
+   "vol_ratio": 0.98,
+   "dividend": null
+  },
+  {
+   "ticker": "BBVA.MC",
+   "price": 21.79,
+   "prev_close": 22.18,
+   "pct": -1.758,
+   "low_pct": -1.984,
+   "rel": -2.14,
+   "vol_ratio": 0.9,
+   "dividend": null
+  },
+  {
+   "ticker": "ANA.MC",
+   "price": 192.9,
+   "prev_close": 196.3,
+   "pct": -1.732,
+   "low_pct": -2.14,
+   "rel": -2.113,
+   "vol_ratio": 0.86,
+   "dividend": null
+  },
+  {
+   "ticker": "UHR.SW",
+   "price": 210.9,
+   "prev_close": 214.6,
+   "pct": -1.724,
+   "low_pct": -2.749,
+   "rel": -2.105,
+   "vol_ratio": 0.77,
+   "dividend": null
+  },
+  {
+   "ticker": "CTT.LS",
+   "price": 4.836,
+   "prev_close": 4.92,
+   "pct": -1.707,
+   "low_pct": -1.911,
+   "rel": -2.089,
+   "vol_ratio": 0.95,
+   "dividend": null
+  },
+  {
+   "ticker": "BIM.PA",
+   "price": 90.75,
+   "prev_close": 92.3,
+   "pct": -1.679,
+   "low_pct": -1.842,
+   "rel": -2.061,
+   "vol_ratio": 1.45,
+   "dividend": null
+  },
+  {
+   "ticker": "BEAN.SW",
+   "price": 790.5,
+   "prev_close": 804.0,
+   "pct": -1.679,
+   "low_pct": -3.234,
+   "rel": -2.06,
+   "vol_ratio": 0.88,
+   "dividend": null
+  },
+  {
+   "ticker": "BIRG.IR",
+   "price": 18.335,
+   "prev_close": 18.64,
+   "pct": -1.636,
+   "low_pct": -1.985,
+   "rel": -2.017,
+   "vol_ratio": 0.79,
+   "dividend": null
+  },
+  {
+   "ticker": "ACX.MC",
+   "price": 14.71,
+   "prev_close": 14.95,
+   "pct": -1.605,
+   "low_pct": -2.007,
+   "rel": -1.987,
+   "vol_ratio": 0.75,
+   "dividend": null
+  },
+  {
+   "ticker": "INGA.AS",
+   "price": 27.5,
+   "prev_close": 27.93,
+   "pct": -1.54,
+   "low_pct": -1.844,
+   "rel": -1.921,
+   "vol_ratio": 0.87,
+   "dividend": null
+  },
+  {
+   "ticker": "PNL.AS",
+   "price": 0.802,
+   "prev_close": 0.8145,
+   "pct": -1.535,
+   "low_pct": -1.535,
+   "rel": -1.916,
+   "vol_ratio": 0.84,
+   "dividend": null
+  },
+  {
+   "ticker": "BAMI.MI",
+   "price": 13.49,
+   "prev_close": 13.7,
+   "pct": -1.533,
+   "low_pct": -2.044,
+   "rel": -1.914,
+   "vol_ratio": 0.64,
+   "dividend": null
+  },
+  {
+   "ticker": "MRL.MC",
+   "price": 11.64,
+   "prev_close": 11.82,
+   "pct": -1.523,
+   "low_pct": -1.523,
+   "rel": -1.904,
+   "vol_ratio": 0.57,
+   "dividend": null
+  },
+  {
+   "ticker": "GVR.IR",
+   "price": 2.305,
+   "prev_close": 2.34,
+   "pct": -1.496,
+   "low_pct": -1.923,
+   "rel": -1.877,
+   "vol_ratio": 0.51,
+   "dividend": null
+  },
+  {
+   "ticker": "ABBN.SW",
+   "price": 70.52,
+   "prev_close": 71.58,
+   "pct": -1.481,
+   "low_pct": -2.403,
+   "rel": -1.862,
+   "vol_ratio": 0.8,
+   "dividend": null
+  },
+  {
+   "ticker": "AKRBP.OL",
+   "price": 316.6,
+   "prev_close": 321.3,
+   "pct": -1.463,
+   "low_pct": -1.463,
+   "rel": -1.844,
+   "vol_ratio": 0.45,
+   "dividend": null
+  },
+  {
+   "ticker": "8TRA.DE",
+   "price": 33.74,
+   "prev_close": 34.24,
+   "pct": -1.46,
+   "low_pct": -1.986,
+   "rel": -1.841,
+   "vol_ratio": 0.59,
+   "dividend": null
+  },
+  {
+   "ticker": "MB.MI",
+   "price": 25.74,
+   "prev_close": 26.12,
+   "pct": -1.455,
+   "low_pct": -1.455,
+   "rel": -1.836,
+   "vol_ratio": 0.61,
+   "dividend": null
+  },
+  {
+   "ticker": "A5G.IR",
+   "price": 10.89,
+   "prev_close": 11.04,
+   "pct": -1.359,
+   "low_pct": -2.491,
+   "rel": -1.74,
+   "vol_ratio": 0.26,
+   "dividend": null
+  },
+  {
+   "ticker": "SAB.MC",
+   "price": 3.492,
+   "prev_close": 3.54,
+   "pct": -1.356,
+   "low_pct": -1.469,
+   "rel": -1.737,
+   "vol_ratio": 0.58,
+   "dividend": null
+  },
+  {
+   "ticker": "SAF.PA",
+   "price": 310.0,
+   "prev_close": 314.2,
+   "pct": -1.337,
+   "low_pct": -1.337,
+   "rel": -1.718,
+   "vol_ratio": 0.83,
+   "dividend": null
+  },
+  {
+   "ticker": "ABB.ST",
+   "price": 860.4,
+   "prev_close": 872.0,
+   "pct": -1.33,
+   "low_pct": -2.5,
+   "rel": -1.711,
+   "vol_ratio": 0.89,
+   "dividend": null
+  },
+  {
+   "ticker": "CABK.MC",
+   "price": 11.26,
+   "prev_close": 11.405,
+   "pct": -1.271,
+   "low_pct": -1.534,
+   "rel": -1.653,
+   "vol_ratio": 0.83,
+   "dividend": null
+  },
+  {
+   "ticker": "TWEKA.AS",
+   "price": 46.66,
+   "prev_close": 47.26,
+   "pct": -1.27,
+   "low_pct": -1.693,
+   "rel": -1.651,
+   "vol_ratio": 0.68,
+   "dividend": null
+  },
+  {
+   "ticker": "NHY.OL",
+   "price": 65.4,
+   "prev_close": 66.24,
+   "pct": -1.268,
+   "low_pct": -2.446,
+   "rel": -1.649,
+   "vol_ratio": 0.92,
+   "dividend": null
+  },
+  {
+   "ticker": "NDA-FI.HE",
+   "price": 16.03,
+   "prev_close": 16.23,
+   "pct": -1.232,
+   "low_pct": -1.232,
+   "rel": -1.613,
+   "vol_ratio": 0.72,
+   "dividend": null
+  },
+  {
+   "ticker": "OMV.VI",
+   "price": 68.75,
+   "prev_close": 69.6,
+   "pct": -1.221,
+   "low_pct": -1.221,
+   "rel": -1.602,
+   "vol_ratio": 0.51,
+   "dividend": null
+  },
+  {
+   "ticker": "AZM.MI",
+   "price": 36.73,
+   "prev_close": 37.18,
+   "pct": -1.21,
+   "low_pct": -1.291,
+   "rel": -1.592,
+   "vol_ratio": 0.65,
+   "dividend": null
+  },
+  {
+   "ticker": "VLK.AS",
+   "price": 61.95,
+   "prev_close": 62.7,
+   "pct": -1.196,
+   "low_pct": -2.711,
+   "rel": -1.577,
+   "vol_ratio": 0.57,
+   "dividend": null
+  },
+  {
+   "ticker": "TREL-B.ST",
+   "price": 478.4,
+   "prev_close": 484.0,
+   "pct": -1.157,
+   "low_pct": -1.157,
+   "rel": -1.538,
+   "vol_ratio": 0.58,
+   "dividend": null
+  },
+  {
+   "ticker": "SUBC.OL",
+   "price": 376.6,
+   "prev_close": 381.0,
+   "pct": -1.155,
+   "low_pct": -1.89,
+   "rel": -1.536,
+   "vol_ratio": 0.78,
+   "dividend": null
+  },
+  {
+   "ticker": "IHG.L",
+   "price": 179.0,
+   "prev_close": 181.05,
+   "pct": -1.132,
+   "low_pct": -1.629,
+   "rel": -1.513,
+   "vol_ratio": 0.72,
+   "dividend": null
+  },
+  {
+   "ticker": "AC.PA",
+   "price": 48.95,
+   "prev_close": 49.5,
+   "pct": -1.111,
+   "low_pct": -1.111,
+   "rel": -1.492,
+   "vol_ratio": 0.6,
+   "dividend": null
+  },
+  {
+   "ticker": "OERL.SW",
+   "price": 4.925,
+   "prev_close": 4.98,
+   "pct": -1.104,
+   "low_pct": -1.807,
+   "rel": -1.486,
+   "vol_ratio": 0.56,
+   "dividend": null
+  },
+  {
+   "ticker": "SPX.L",
+   "price": 7680.0,
+   "prev_close": 7765.0,
+   "pct": -1.095,
+   "low_pct": -1.352,
+   "rel": -1.476,
+   "vol_ratio": 0.54,
+   "dividend": null
+  },
+  {
+   "ticker": "BMED.MI",
+   "price": 21.3,
+   "prev_close": 21.53,
+   "pct": -1.068,
+   "low_pct": -1.161,
+   "rel": -1.449,
+   "vol_ratio": 0.58,
+   "dividend": null
+  },
+  {
+   "ticker": "HSBA.L",
+   "price": 1278.2,
+   "prev_close": 1292.0,
+   "pct": -1.068,
+   "low_pct": -1.594,
+   "rel": -1.449,
+   "vol_ratio": 0.56,
+   "dividend": null
+  },
+  {
+   "ticker": "AALB.AS",
+   "price": 41.06,
+   "prev_close": 41.5,
+   "pct": -1.06,
+   "low_pct": -2.265,
+   "rel": -1.441,
+   "vol_ratio": 0.72,
+   "dividend": null
+  },
+  {
+   "ticker": "COA.L",
+   "price": 71.4,
+   "prev_close": 72.15,
+   "pct": -1.04,
+   "low_pct": -1.04,
+   "rel": -1.421,
+   "vol_ratio": 1.69,
+   "dividend": null
+  },
+  {
+   "ticker": "CHG.L",
+   "price": 593.5,
+   "prev_close": 599.5,
+   "pct": -1.001,
+   "low_pct": -1.334,
+   "rel": -1.382,
+   "vol_ratio": 0.65,
+   "dividend": null
+  },
+  {
+   "ticker": "ABDN.L",
+   "price": 238.0,
+   "prev_close": 240.4,
+   "pct": -0.998,
+   "low_pct": -1.498,
+   "rel": -1.38,
+   "vol_ratio": 0.96,
+   "dividend": null
+  },
+  {
+   "ticker": "AIR.PA",
+   "price": 200.85,
+   "prev_close": 202.85,
+   "pct": -0.986,
+   "low_pct": -1.035,
+   "rel": -1.367,
+   "vol_ratio": 0.75,
+   "dividend": null
+  },
+  {
+   "ticker": "EQNR.OL",
+   "price": 390.7,
+   "prev_close": 394.5,
+   "pct": -0.963,
+   "low_pct": -1.115,
+   "rel": -1.344,
+   "vol_ratio": 0.8,
+   "dividend": null
+  },
+  {
+   "ticker": "NDA-SE.ST",
+   "price": 180.0,
+   "prev_close": 181.75,
+   "pct": -0.963,
+   "low_pct": -0.963,
+   "rel": -1.344,
+   "vol_ratio": 1.03,
+   "dividend": null
+  },
+  {
+   "ticker": "FAN.L",
+   "price": 629.0,
+   "prev_close": 635.0,
+   "pct": -0.945,
+   "low_pct": -2.835,
+   "rel": -1.326,
+   "vol_ratio": 0.65,
+   "dividend": null
+  },
+  {
+   "ticker": "SBMO.AS",
+   "price": 36.22,
+   "prev_close": 36.56,
+   "pct": -0.93,
+   "low_pct": -1.805,
+   "rel": -1.311,
+   "vol_ratio": 0.88,
+   "dividend": null
+  },
+  {
+   "ticker": "VOW3.DE",
+   "price": 64.0,
+   "prev_close": 64.6,
+   "pct": -0.929,
+   "low_pct": -1.61,
+   "rel": -1.31,
+   "vol_ratio": 1.08,
+   "dividend": null
+  },
+  {
+   "ticker": "TIETO.HE",
+   "price": 18.64,
+   "prev_close": 18.81,
+   "pct": -0.904,
+   "low_pct": -2.02,
+   "rel": -1.285,
+   "vol_ratio": 1.05,
+   "dividend": null
+  },
+  {
+   "ticker": "ENI.MI",
+   "price": 24.79,
+   "prev_close": 25.01,
+   "pct": -0.88,
+   "low_pct": -1.319,
+   "rel": -1.261,
+   "vol_ratio": 0.81,
+   "dividend": null
+  },
+  {
+   "ticker": "GLE.PA",
+   "price": 67.85,
+   "prev_close": 68.45,
+   "pct": -0.877,
+   "low_pct": -1.388,
+   "rel": -1.258,
+   "vol_ratio": 1.02,
+   "dividend": null
+  },
+  {
+   "ticker": "ISP.MI",
+   "price": 5.709,
+   "prev_close": 5.759,
+   "pct": -0.868,
+   "low_pct": -1.511,
+   "rel": -1.249,
+   "vol_ratio": 0.73,
+   "dividend": null
+  },
+  {
+   "ticker": "EPI-A.ST",
+   "price": 241.5,
+   "prev_close": 243.6,
+   "pct": -0.862,
+   "low_pct": -3.325,
+   "rel": -1.243,
+   "vol_ratio": 0.87,
+   "dividend": null
+  },
+  {
+   "ticker": "ALFA.ST",
+   "price": 557.2,
+   "prev_close": 562.0,
+   "pct": -0.854,
+   "low_pct": -1.779,
+   "rel": -1.235,
+   "vol_ratio": 0.74,
+   "dividend": null
+  },
+  {
+   "ticker": "FBK.MI",
+   "price": 21.14,
+   "prev_close": 21.32,
+   "pct": -0.844,
+   "low_pct": -1.266,
+   "rel": -1.225,
+   "vol_ratio": 0.85,
+   "dividend": null
+  },
+  {
+   "ticker": "SON.LS",
+   "price": 2.39,
+   "prev_close": 2.41,
+   "pct": -0.83,
+   "low_pct": -1.245,
+   "rel": -1.211,
+   "vol_ratio": 0.69,
+   "dividend": null
+  },
+  {
+   "ticker": "GF.SW",
+   "price": 60.4,
+   "prev_close": 60.9,
+   "pct": -0.821,
+   "low_pct": -1.478,
+   "rel": -1.202,
+   "vol_ratio": 0.61,
+   "dividend": null
+  },
+  {
+   "ticker": "EN.PA",
+   "price": 44.71,
+   "prev_close": 45.08,
+   "pct": -0.821,
+   "low_pct": -0.821,
+   "rel": -1.202,
+   "vol_ratio": 0.79,
+   "dividend": null
+  },
+  {
+   "ticker": "KGF.L",
+   "price": 364.3,
+   "prev_close": 367.3,
+   "pct": -0.817,
+   "low_pct": -2.205,
+   "rel": -1.198,
+   "vol_ratio": 0.83,
+   "dividend": null
+  },
+  {
+   "ticker": "IMI.L",
+   "price": 2924.0,
+   "prev_close": 2948.0,
+   "pct": -0.814,
+   "low_pct": -2.035,
+   "rel": -1.195,
+   "vol_ratio": 0.35,
+   "dividend": null
+  },
+  {
+   "ticker": "UBSG.SW",
+   "price": 37.8,
+   "prev_close": 38.11,
+   "pct": -0.813,
+   "low_pct": -0.892,
+   "rel": -1.195,
+   "vol_ratio": 0.9,
+   "dividend": null
+  },
+  {
+   "ticker": "SAN.PA",
+   "price": 99.63,
+   "prev_close": 100.44,
+   "pct": -0.806,
+   "low_pct": -1.264,
+   "rel": -1.188,
+   "vol_ratio": 0.75,
+   "dividend": null
+  },
+  {
+   "ticker": "UNI.MC",
+   "price": 3.236,
+   "prev_close": 3.262,
+   "pct": -0.797,
+   "low_pct": -1.471,
+   "rel": -1.178,
+   "vol_ratio": 1.39,
+   "dividend": null
+  },
+  {
+   "ticker": "NXT.L",
+   "price": 15600.0,
+   "prev_close": 15725.0,
+   "pct": -0.795,
+   "low_pct": -0.795,
+   "rel": -1.176,
+   "vol_ratio": 0.84,
+   "dividend": null
+  },
+  {
+   "ticker": "BKT.MC",
+   "price": 13.24,
+   "prev_close": 13.345,
+   "pct": -0.787,
+   "low_pct": -1.236,
+   "rel": -1.168,
+   "vol_ratio": 1.02,
+   "dividend": null
+  },
+  {
+   "ticker": "VIG.VI",
+   "price": 75.9,
+   "prev_close": 76.5,
+   "pct": -0.784,
+   "low_pct": -1.699,
+   "rel": -1.166,
+   "vol_ratio": 0.64,
+   "dividend": null
+  },
+  {
+   "ticker": "DANSKE.CO",
+   "price": 368.0,
+   "prev_close": 370.7,
+   "pct": -0.728,
+   "low_pct": -1.43,
+   "rel": -1.11,
+   "vol_ratio": 0.49,
+   "dividend": null
+  },
+  {
+   "ticker": "SCYR.MC",
+   "price": 4.376,
+   "prev_close": 4.408,
+   "pct": -0.726,
+   "low_pct": -0.953,
+   "rel": -1.107,
+   "vol_ratio": 0.59,
+   "dividend": null
+  },
+  {
+   "ticker": "PAG.L",
+   "price": 711.0,
+   "prev_close": 716.0,
+   "pct": -0.698,
+   "low_pct": -0.935,
+   "rel": -1.08,
+   "vol_ratio": 1.47,
+   "dividend": null
+  },
+  {
+   "ticker": "VOW.DE",
+   "price": 64.2,
+   "prev_close": 64.65,
+   "pct": -0.696,
+   "low_pct": -1.624,
+   "rel": -1.077,
+   "vol_ratio": 0.93,
+   "dividend": null
+  },
+  {
+   "ticker": "REP.MC",
+   "price": 28.77,
+   "prev_close": 28.97,
+   "pct": -0.69,
+   "low_pct": -1.415,
+   "rel": -1.072,
+   "vol_ratio": 0.99,
+   "dividend": null
+  },
+  {
+   "ticker": "GEBN.SW",
+   "price": 582.2,
+   "prev_close": 586.2,
+   "pct": -0.682,
+   "low_pct": -1.058,
+   "rel": -1.064,
+   "vol_ratio": 0.95,
+   "dividend": null
+  },
+  {
+   "ticker": "FGR.PA",
+   "price": 111.0,
+   "prev_close": 111.75,
+   "pct": -0.671,
+   "low_pct": -0.895,
+   "rel": -1.052,
+   "vol_ratio": 0.78,
+   "dividend": null
+  },
+  {
+   "ticker": "AVOL.SW",
+   "price": 47.0,
+   "prev_close": 47.3,
+   "pct": -0.634,
+   "low_pct": -0.634,
+   "rel": -1.015,
+   "vol_ratio": 0.91,
+   "dividend": null
+  },
+  {
+   "ticker": "NSI.AS",
+   "price": 17.22,
+   "prev_close": 17.32,
+   "pct": -0.577,
+   "low_pct": -0.693,
+   "rel": -0.959,
+   "vol_ratio": 1.07,
+   "dividend": null
+  },
+  {
+   "ticker": "TEN.MI",
+   "price": 26.67,
+   "prev_close": 26.82,
+   "pct": -0.559,
+   "low_pct": -1.864,
+   "rel": -0.94,
+   "vol_ratio": 0.69,
+   "dividend": null
+  },
+  {
+   "ticker": "VIV.PA",
+   "price": 1.611,
+   "prev_close": 1.62,
+   "pct": -0.556,
+   "low_pct": -0.802,
+   "rel": -0.937,
+   "vol_ratio": 0.72,
+   "dividend": null
+  },
+  {
+   "ticker": "MC.PA",
+   "price": 396.65,
+   "prev_close": 398.8,
+   "pct": -0.539,
+   "low_pct": -0.771,
+   "rel": -0.92,
+   "vol_ratio": 0.85,
+   "dividend": null
+  },
+  {
+   "ticker": "SIE.DE",
+   "price": 267.8,
+   "prev_close": 269.25,
+   "pct": -0.539,
+   "low_pct": -2.321,
+   "rel": -0.92,
+   "vol_ratio": 0.71,
+   "dividend": null
+  },
+  {
+   "ticker": "DIA.MI",
+   "price": 77.7,
+   "prev_close": 78.12,
+   "pct": -0.538,
+   "low_pct": -0.538,
+   "rel": -0.919,
+   "vol_ratio": 0.71,
+   "dividend": null
+  },
+  {
+   "ticker": "BP.L",
+   "price": 566.5,
+   "prev_close": 569.5,
+   "pct": -0.527,
+   "low_pct": -0.737,
+   "rel": -0.908,
+   "vol_ratio": 0.46,
+   "dividend": null
+  },
+  {
+   "ticker": "KEMIRA.HE",
+   "price": 15.36,
+   "prev_close": 15.44,
+   "pct": -0.518,
+   "low_pct": -0.907,
+   "rel": -0.899,
+   "vol_ratio": 0.57,
+   "dividend": null
+  },
+  {
+   "ticker": "INVP.L",
+   "price": 578.0,
+   "prev_close": 581.0,
+   "pct": -0.516,
+   "low_pct": -1.205,
+   "rel": -0.898,
+   "vol_ratio": 0.47,
+   "dividend": null
+  },
+  {
+   "ticker": "DSV.CO",
+   "price": 1466.0,
+   "prev_close": 1473.5,
+   "pct": -0.509,
+   "low_pct": -0.814,
+   "rel": -0.89,
+   "vol_ratio": 0.58,
+   "dividend": null
+  },
+  {
+   "ticker": "WTB.L",
+   "price": 2737.0,
+   "prev_close": 2751.0,
+   "pct": -0.509,
+   "low_pct": -0.582,
+   "rel": -0.89,
+   "vol_ratio": 0.75,
+   "dividend": null
+  },
+  {
+   "ticker": "HEXA-B.ST",
+   "price": 110.75,
+   "prev_close": 111.3,
+   "pct": -0.494,
+   "low_pct": -1.438,
+   "rel": -0.875,
+   "vol_ratio": 0.8,
+   "dividend": null
+  },
+  {
+   "ticker": "BARC.L",
+   "price": 413.0,
+   "prev_close": 415.05,
+   "pct": -0.494,
+   "low_pct": -1.217,
+   "rel": -0.875,
+   "vol_ratio": 0.72,
+   "dividend": null
+  },
+  {
+   "ticker": "DPLM.L",
+   "price": 7210.0,
+   "prev_close": 7245.0,
+   "pct": -0.483,
+   "low_pct": -2.001,
+   "rel": -0.864,
+   "vol_ratio": 0.91,
+   "dividend": null
+  },
+  {
+   "ticker": "BAER.SW",
+   "price": 61.82,
+   "prev_close": 62.12,
+   "pct": -0.483,
+   "low_pct": -0.934,
+   "rel": -0.864,
+   "vol_ratio": 0.61,
+   "dividend": null
+  },
+  {
+   "ticker": "AGN.AS",
+   "price": 7.936,
+   "prev_close": 7.974,
+   "pct": -0.477,
+   "low_pct": -0.477,
+   "rel": -0.858,
+   "vol_ratio": 0.95,
+   "dividend": null
+  },
+  {
+   "ticker": "CKN.L",
+   "price": 4686.0,
+   "prev_close": 4708.0,
+   "pct": -0.467,
+   "low_pct": -1.912,
+   "rel": -0.848,
+   "vol_ratio": 0.77,
+   "dividend": null
+  },
+  {
+   "ticker": "ERIC-B.ST",
+   "price": 107.35,
+   "prev_close": 107.85,
+   "pct": -0.464,
+   "low_pct": -1.715,
+   "rel": -0.845,
+   "vol_ratio": 0.77,
+   "dividend": null
+  },
+  {
+   "ticker": "JYSK.CO",
+   "price": 1079.0,
+   "prev_close": 1084.0,
+   "pct": -0.461,
+   "low_pct": -0.554,
+   "rel": -0.842,
+   "vol_ratio": 0.68,
+   "dividend": null
+  },
+  {
+   "ticker": "METSO.HE",
+   "price": 15.19,
+   "prev_close": 15.26,
+   "pct": -0.459,
+   "low_pct": -3.735,
+   "rel": -0.84,
+   "vol_ratio": 0.69,
+   "dividend": null
+  },
+  {
+   "ticker": "TTE.PA",
+   "price": 80.55,
+   "prev_close": 80.92,
+   "pct": -0.457,
+   "low_pct": -0.482,
+   "rel": -0.838,
+   "vol_ratio": 0.82,
+   "dividend": null
+  },
+  {
+   "ticker": "LLOY.L",
+   "price": 94.8,
+   "prev_close": 95.22,
+   "pct": -0.441,
+   "low_pct": -0.798,
+   "rel": -0.822,
+   "vol_ratio": 0.65,
+   "dividend": null
+  },
+  {
+   "ticker": "SWED-A.ST",
+   "price": 408.6,
+   "prev_close": 410.4,
+   "pct": -0.439,
+   "low_pct": -0.731,
+   "rel": -0.82,
+   "vol_ratio": 1.06,
+   "dividend": null
+  },
+  {
+   "ticker": "GFRD.L",
+   "price": 685.0,
+   "prev_close": 688.0,
+   "pct": -0.436,
+   "low_pct": -3.343,
+   "rel": -0.817,
+   "vol_ratio": 0.45,
+   "dividend": null
+  },
+  {
+   "ticker": "SAND.ST",
+   "price": 344.2,
+   "prev_close": 345.7,
+   "pct": -0.434,
+   "low_pct": -3.5,
+   "rel": -0.815,
+   "vol_ratio": 0.79,
+   "dividend": null
+  },
+  {
+   "ticker": "WEIR.L",
+   "price": 2312.0,
+   "prev_close": 2322.0,
+   "pct": -0.431,
+   "low_pct": -2.326,
+   "rel": -0.812,
+   "vol_ratio": 0.99,
+   "dividend": null
+  },
+  {
+   "ticker": "VALMT.HE",
+   "price": 28.52,
+   "prev_close": 28.64,
+   "pct": -0.419,
+   "low_pct": -1.397,
+   "rel": -0.8,
+   "vol_ratio": 0.6,
+   "dividend": null
+  },
+  {
+   "ticker": "VOE.VI",
+   "price": 33.56,
+   "prev_close": 33.7,
+   "pct": -0.415,
+   "low_pct": -1.662,
+   "rel": -0.797,
+   "vol_ratio": 1.01,
+   "dividend": null
+  },
+  {
+   "ticker": "HEIJM.AS",
+   "price": 84.5,
+   "prev_close": 84.85,
+   "pct": -0.412,
+   "low_pct": -1.768,
+   "rel": -0.794,
+   "vol_ratio": 1.01,
+   "dividend": null
+  },
+  {
+   "ticker": "ADDT-B.ST",
+   "price": 339.2,
+   "prev_close": 340.6,
+   "pct": -0.411,
+   "low_pct": -1.82,
+   "rel": -0.792,
+   "vol_ratio": 0.72,
+   "dividend": null
+  },
+  {
+   "ticker": "SHELL.AS",
+   "price": 45.085,
+   "prev_close": 45.27,
+   "pct": -0.409,
+   "low_pct": -0.486,
+   "rel": -0.79,
+   "vol_ratio": 0.88,
+   "dividend": null
+  },
+  {
+   "ticker": "FORTUM.HE",
+   "price": 23.18,
+   "prev_close": 23.26,
+   "pct": -0.344,
+   "low_pct": -1.075,
+   "rel": -0.725,
+   "vol_ratio": 0.56,
+   "dividend": null
+  },
+  {
+   "ticker": "HEN3.DE",
+   "price": 89.26,
+   "prev_close": 89.56,
+   "pct": -0.335,
+   "low_pct": -0.469,
+   "rel": -0.716,
+   "vol_ratio": 1.08,
+   "dividend": null
+  },
+  {
+   "ticker": "SEB-A.ST",
+   "price": 210.3,
+   "prev_close": 211.0,
+   "pct": -0.332,
+   "low_pct": -0.948,
+   "rel": -0.713,
+   "vol_ratio": 0.88,
+   "dividend": null
+  },
+  {
+   "ticker": "GLEN.L",
+   "price": 485.4,
+   "prev_close": 486.95,
+   "pct": -0.318,
+   "low_pct": -3.193,
+   "rel": -0.7,
+   "vol_ratio": 0.71,
+   "dividend": null
+  },
+  {
+   "ticker": "PIRC.MI",
+   "price": 6.285,
+   "prev_close": 6.305,
+   "pct": -0.317,
+   "low_pct": -0.476,
+   "rel": -0.698,
+   "vol_ratio": 0.41,
+   "dividend": null
+  },
+  {
+   "ticker": "BNR.DE",
+   "price": 56.74,
+   "prev_close": 56.92,
+   "pct": -0.316,
+   "low_pct": -1.089,
+   "rel": -0.697,
+   "vol_ratio": 0.75,
+   "dividend": null
+  },
+  {
+   "ticker": "KNIN.SW",
+   "price": 226.2,
+   "prev_close": 226.9,
+   "pct": -0.309,
+   "low_pct": -0.529,
+   "rel": -0.69,
+   "vol_ratio": 0.79,
+   "dividend": null
+  },
+  {
+   "ticker": "PSH.L",
+   "price": 4012.0,
+   "prev_close": 4024.0,
+   "pct": -0.298,
+   "low_pct": -1.441,
+   "rel": -0.679,
+   "vol_ratio": 0.97,
+   "dividend": null
+  },
+  {
+   "ticker": "INCH.L",
+   "price": 676.0,
+   "prev_close": 678.0,
+   "pct": -0.295,
+   "low_pct": -0.369,
+   "rel": -0.676,
+   "vol_ratio": 0.77,
+   "dividend": null
+  },
+  {
+   "ticker": "ANE.MC",
+   "price": 20.66,
+   "prev_close": 20.72,
+   "pct": -0.29,
+   "low_pct": -1.062,
+   "rel": -0.671,
+   "vol_ratio": 0.83,
+   "dividend": null
+  },
+  {
+   "ticker": "YAR.OL",
+   "price": 391.4,
+   "prev_close": 392.5,
+   "pct": -0.28,
+   "low_pct": -0.917,
+   "rel": -0.661,
+   "vol_ratio": 0.58,
+   "dividend": null
+  },
+  {
+   "ticker": "KLR.L",
+   "price": 2858.0,
+   "prev_close": 2866.0,
+   "pct": -0.279,
+   "low_pct": -1.465,
+   "rel": -0.66,
+   "vol_ratio": 0.34,
+   "dividend": null
+  },
+  {
+   "ticker": "IMCD.AS",
+   "price": 107.4,
+   "prev_close": 107.7,
+   "pct": -0.279,
+   "low_pct": -1.3,
+   "rel": -0.66,
+   "vol_ratio": 1.23,
+   "dividend": null
+  },
+  {
+   "ticker": "BBY.L",
+   "price": 950.5,
+   "prev_close": 953.0,
+   "pct": -0.262,
+   "low_pct": -1.312,
+   "rel": -0.644,
+   "vol_ratio": 1.73,
+   "dividend": null
+  },
+  {
+   "ticker": "DG.PA",
+   "price": 117.75,
+   "prev_close": 118.05,
+   "pct": -0.254,
+   "low_pct": -0.254,
+   "rel": -0.635,
+   "vol_ratio": 0.67,
+   "dividend": null
+  },
+  {
+   "ticker": "RS1.L",
+   "price": 790.0,
+   "prev_close": 792.0,
+   "pct": -0.253,
+   "low_pct": -1.705,
+   "rel": -0.634,
+   "vol_ratio": 0.36,
+   "dividend": null
+  },
+  {
+   "ticker": "PST.MI",
+   "price": 24.08,
+   "prev_close": 24.14,
+   "pct": -0.249,
+   "low_pct": -0.249,
+   "rel": -0.63,
+   "vol_ratio": 0.53,
+   "dividend": null
+  },
+  {
+   "ticker": "DRX.L",
+   "price": 905.0,
+   "prev_close": 907.0,
+   "pct": -0.221,
+   "low_pct": -0.937,
+   "rel": -0.602,
+   "vol_ratio": 1.61,
+   "dividend": null
+  },
+  {
+   "ticker": "SMIN.L",
+   "price": 2787.0,
+   "prev_close": 2793.0,
+   "pct": -0.215,
+   "low_pct": -1.647,
+   "rel": -0.596,
+   "vol_ratio": 0.85,
+   "dividend": null
+  },
+  {
+   "ticker": "SHEL.L",
+   "price": 3757.5,
+   "prev_close": 3765.5,
+   "pct": -0.212,
+   "low_pct": -0.425,
+   "rel": -0.594,
+   "vol_ratio": 0.46,
+   "dividend": null
+  },
+  {
+   "ticker": "AI.PA",
+   "price": 194.26,
+   "prev_close": 194.66,
+   "pct": -0.205,
+   "low_pct": -0.205,
+   "rel": -0.587,
+   "vol_ratio": 1.17,
+   "dividend": null
+  },
+  {
+   "ticker": "ELM.L",
+   "price": 197.0,
+   "prev_close": 197.4,
+   "pct": -0.203,
+   "low_pct": -2.432,
+   "rel": -0.584,
+   "vol_ratio": 0.28,
+   "dividend": null
+  },
+  {
+   "ticker": "HWDN.L",
+   "price": 785.0,
+   "prev_close": 786.5,
+   "pct": -0.191,
+   "low_pct": -1.081,
+   "rel": -0.572,
+   "vol_ratio": 0.97,
+   "dividend": null
+  },
+  {
+   "ticker": "ACA.PA",
+   "price": 15.77,
+   "prev_close": 15.8,
+   "pct": -0.19,
+   "low_pct": -0.443,
+   "rel": -0.571,
+   "vol_ratio": 0.79,
+   "dividend": null
+  },
+  {
+   "ticker": "BC.MI",
+   "price": 85.6,
+   "prev_close": 85.76,
+   "pct": -0.187,
+   "low_pct": -1.003,
+   "rel": -0.568,
+   "vol_ratio": 0.56,
+   "dividend": null
+  },
+  {
+   "ticker": "EMSN.SW",
+   "price": 828.5,
+   "prev_close": 830.0,
+   "pct": -0.181,
+   "low_pct": -0.904,
+   "rel": -0.562,
+   "vol_ratio": 0.66,
+   "dividend": null
+  },
+  {
+   "ticker": "VPK.AS",
+   "price": 56.0,
+   "prev_close": 56.1,
+   "pct": -0.178,
+   "low_pct": -0.891,
+   "rel": -0.559,
+   "vol_ratio": 0.77,
+   "dividend": null
+  },
+  {
+   "ticker": "STERV.HE",
+   "price": 9.02,
+   "prev_close": 9.036,
+   "pct": -0.177,
+   "low_pct": -0.93,
+   "rel": -0.558,
+   "vol_ratio": 0.76,
+   "dividend": null
+  },
+  {
+   "ticker": "FGP.L",
+   "price": 229.0,
+   "prev_close": 229.4,
+   "pct": -0.174,
+   "low_pct": -1.831,
+   "rel": -0.556,
+   "vol_ratio": 1.72,
+   "dividend": null
+  },
+  {
+   "ticker": "TPK.L",
+   "price": 577.0,
+   "prev_close": 578.0,
+   "pct": -0.173,
+   "low_pct": -1.211,
+   "rel": -0.554,
+   "vol_ratio": 2.21,
+   "dividend": null
+  },
+  {
+   "ticker": "IRES.IR",
+   "price": 1.366,
+   "prev_close": 1.368,
+   "pct": -0.146,
+   "low_pct": -0.292,
+   "rel": -0.527,
+   "vol_ratio": 0.03,
+   "dividend": null
+  },
+  {
+   "ticker": "ALSYDB.CO",
+   "price": 711.5,
+   "prev_close": 712.5,
+   "pct": -0.14,
+   "low_pct": -0.912,
+   "rel": -0.522,
+   "vol_ratio": 0.53,
+   "dividend": null
+  },
+  {
+   "ticker": "NWG.L",
+   "price": 585.8,
+   "prev_close": 586.6,
+   "pct": -0.136,
+   "low_pct": -0.341,
+   "rel": -0.518,
+   "vol_ratio": 0.97,
+   "dividend": null
+  },
+  {
+   "ticker": "WIE.VI",
+   "price": 14.65,
+   "prev_close": 14.67,
+   "pct": -0.136,
+   "low_pct": -2.045,
+   "rel": -0.518,
+   "vol_ratio": 0.76,
+   "dividend": null
+  },
+  {
+   "ticker": "PSPN.SW",
+   "price": 148.2,
+   "prev_close": 148.4,
+   "pct": -0.135,
+   "low_pct": -0.135,
+   "rel": -0.516,
+   "vol_ratio": 0.65,
+   "dividend": null
+  },
+  {
+   "ticker": "MONC.MI",
+   "price": 39.54,
+   "prev_close": 39.59,
+   "pct": -0.126,
+   "low_pct": -0.606,
+   "rel": -0.507,
+   "vol_ratio": 0.78,
+   "dividend": null
+  },
+  {
+   "ticker": "ROP.SW",
+   "price": 409.5,
+   "prev_close": 410.0,
+   "pct": -0.122,
+   "low_pct": -0.244,
+   "rel": -0.503,
+   "vol_ratio": 0.78,
+   "dividend": null
+  },
+  {
+   "ticker": "ICG.L",
+   "price": 1796.0,
+   "prev_close": 1798.0,
+   "pct": -0.111,
+   "low_pct": -1.112,
+   "rel": -0.492,
+   "vol_ratio": 1.31,
+   "dividend": null
+  },
+  {
+   "ticker": "AKE.PA",
+   "price": 55.55,
+   "prev_close": 55.6,
+   "pct": -0.09,
+   "low_pct": -1.259,
+   "rel": -0.471,
+   "vol_ratio": 1.12,
+   "dividend": null
+  },
+  {
+   "ticker": "PSN.L",
+   "price": 1188.5,
+   "prev_close": 1189.5,
+   "pct": -0.084,
+   "low_pct": -0.757,
+   "rel": -0.465,
+   "vol_ratio": 0.94,
+   "dividend": null
+  },
+  {
+   "ticker": "NN.AS",
+   "price": 80.4,
+   "prev_close": 80.46,
+   "pct": -0.075,
+   "low_pct": -0.423,
+   "rel": -0.456,
+   "vol_ratio": 0.88,
+   "dividend": null
+  },
+  {
+   "ticker": "INVE-B.ST",
+   "price": 418.05,
+   "prev_close": 418.35,
+   "pct": -0.072,
+   "low_pct": -1.04,
+   "rel": -0.453,
+   "vol_ratio": 1.15,
+   "dividend": null
+  },
+  {
+   "ticker": "BNP.PA",
+   "price": 93.44,
+   "prev_close": 93.5,
+   "pct": -0.064,
+   "low_pct": -0.674,
+   "rel": -0.445,
+   "vol_ratio": 0.78,
+   "dividend": null
+  },
+  {
+   "ticker": "SKA-B.ST",
+   "price": 319.3,
+   "prev_close": 319.5,
+   "pct": -0.063,
+   "low_pct": -0.939,
+   "rel": -0.444,
+   "vol_ratio": 0.8,
+   "dividend": null
+  },
+  {
+   "ticker": "SDLF.L",
+   "price": 879.0,
+   "prev_close": 879.5,
+   "pct": -0.057,
+   "low_pct": -0.284,
+   "rel": -0.438,
+   "vol_ratio": 0.64,
+   "dividend": null
+  },
+  {
+   "ticker": "BOY.L",
+   "price": 921.5,
+   "prev_close": 922.0,
+   "pct": -0.054,
+   "low_pct": -0.108,
+   "rel": -0.435,
+   "vol_ratio": 0.39,
+   "dividend": null
+  },
+  {
+   "ticker": "SIKA.SW",
+   "price": 195.6,
+   "prev_close": 195.7,
+   "pct": -0.051,
+   "low_pct": -0.741,
+   "rel": -0.432,
+   "vol_ratio": 0.7,
+   "dividend": null
+  },
+  {
+   "ticker": "A2A.MI",
+   "price": 2.233,
+   "prev_close": 2.234,
+   "pct": -0.045,
+   "low_pct": -0.269,
+   "rel": -0.426,
+   "vol_ratio": 0.86,
+   "dividend": null
+  },
+  {
+   "ticker": "VSVS.L",
+   "price": 481.0,
+   "prev_close": 481.2,
+   "pct": -0.042,
+   "low_pct": -0.707,
+   "rel": -0.423,
+   "vol_ratio": 0.44,
+   "dividend": null
+  },
+  {
+   "ticker": "RIO.L",
+   "price": 6171.0,
+   "prev_close": 6172.0,
+   "pct": -0.016,
+   "low_pct": -3.273,
+   "rel": -0.397,
+   "vol_ratio": 0.86,
+   "dividend": null
+  },
+  {
+   "ticker": "IBS.LS",
+   "price": 9.0,
+   "prev_close": 9.0,
+   "pct": 0.0,
+   "low_pct": -0.444,
+   "rel": -0.381,
+   "vol_ratio": 2.03,
+   "dividend": null
+  },
+  {
+   "ticker": "DCC.L",
+   "price": 6475.0,
+   "prev_close": 6475.0,
+   "pct": 0.0,
+   "low_pct": 0.0,
+   "rel": -0.381,
+   "vol_ratio": 0.37,
+   "dividend": null
+  },
+  {
+   "ticker": "ITRK.L",
+   "price": 5910.0,
+   "prev_close": 5910.0,
+   "pct": 0.0,
+   "low_pct": -0.085,
+   "rel": -0.381,
+   "vol_ratio": 0.38,
+   "dividend": null
+  },
+  {
+   "ticker": "ITX.MC",
+   "price": 59.66,
+   "prev_close": 59.66,
+   "pct": 0.0,
+   "low_pct": -0.134,
+   "rel": -0.381,
+   "vol_ratio": 0.62,
+   "dividend": null
+  },
+  {
+   "ticker": "C5H.IR",
+   "price": 2.865,
+   "prev_close": 2.865,
+   "pct": 0.0,
+   "low_pct": -2.094,
+   "rel": -0.381,
+   "vol_ratio": 0.27,
+   "dividend": null
+  },
+  {
+   "ticker": "EG7.IR",
+   "price": 19.2,
+   "prev_close": 19.2,
+   "pct": 0.0,
+   "low_pct": -1.042,
+   "rel": -0.381,
+   "vol_ratio": 0.16,
+   "dividend": null
+  },
+  {
+   "ticker": "MGNS.L",
+   "price": 4346.0,
+   "prev_close": 4346.0,
+   "pct": 0.0,
+   "low_pct": -0.644,
+   "rel": -0.381,
+   "vol_ratio": 0.53,
+   "dividend": null
+  },
+  {
+   "ticker": "HILS.L",
+   "price": 3120.0,
+   "prev_close": 3120.0,
+   "pct": 0.0,
+   "low_pct": -1.603,
+   "rel": -0.381,
+   "vol_ratio": 0.42,
+   "dividend": null
+  },
+  {
+   "ticker": "TATE.L",
+   "price": 561.0,
+   "prev_close": 561.0,
+   "pct": 0.0,
+   "low_pct": -0.178,
+   "rel": -0.381,
+   "vol_ratio": 0.15,
+   "dividend": null
+  },
+  {
+   "ticker": "CRBN.AS",
+   "price": 26.12,
+   "prev_close": 26.12,
+   "pct": 0.0,
+   "low_pct": 0.0,
+   "rel": -0.381,
+   "vol_ratio": 0.64,
+   "dividend": null
+  },
+  {
+   "ticker": "JMAT.L",
+   "price": 2664.0,
+   "prev_close": 2664.0,
+   "pct": 0.0,
+   "low_pct": -1.577,
+   "rel": -0.381,
+   "vol_ratio": 0.58,
+   "dividend": null
+  },
+  {
+   "ticker": "CAST.ST",
+   "price": 137.45,
+   "prev_close": 137.45,
+   "pct": 0.0,
+   "low_pct": -0.182,
+   "rel": -0.381,
+   "vol_ratio": 0.77,
+   "dividend": null
+  },
+  {
+   "ticker": "LIGHT.AS",
+   "price": 14.86,
+   "prev_close": 14.86,
+   "pct": 0.0,
+   "low_pct": -1.144,
+   "rel": -0.381,
+   "vol_ratio": 0.81,
+   "dividend": null
+  },
+  {
+   "ticker": "LHA.DE",
+   "price": 8.852,
+   "prev_close": 8.85,
+   "pct": 0.023,
+   "low_pct": -0.542,
+   "rel": -0.359,
+   "vol_ratio": 0.74,
+   "dividend": null
+  },
+  {
+   "ticker": "CRDA.L",
+   "price": 4021.0,
+   "prev_close": 4020.0,
+   "pct": 0.025,
+   "low_pct": -0.274,
+   "rel": -0.356,
+   "vol_ratio": 0.92,
+   "dividend": null
+  },
+  {
+   "ticker": "RKT.L",
+   "price": 5716.0,
+   "prev_close": 5714.0,
+   "pct": 0.035,
+   "low_pct": -0.035,
+   "rel": -0.346,
+   "vol_ratio": 1.4,
+   "dividend": null
+  },
+  {
+   "ticker": "ROR.L",
+   "price": 494.2,
+   "prev_close": 494.0,
+   "pct": 0.04,
+   "low_pct": -0.04,
+   "rel": -0.341,
+   "vol_ratio": 0.31,
+   "dividend": null
+  },
+  {
+   "ticker": "UPM.HE",
+   "price": 21.3,
+   "prev_close": 21.29,
+   "pct": 0.047,
+   "low_pct": -0.564,
+   "rel": -0.334,
+   "vol_ratio": 0.78,
+   "dividend": null
+  },
+  {
+   "ticker": "BOL.PA",
+   "price": 3.812,
+   "prev_close": 3.81,
+   "pct": 0.052,
+   "low_pct": -0.052,
+   "rel": -0.329,
+   "vol_ratio": 0.59,
+   "dividend": null
+  },
+  {
+   "ticker": "DLN.L",
+   "price": 1885.0,
+   "prev_close": 1884.0,
+   "pct": 0.053,
+   "low_pct": -0.584,
+   "rel": -0.328,
+   "vol_ratio": 0.84,
+   "dividend": null
+  },
+  {
+   "ticker": "GNC.L",
+   "price": 306.2,
+   "prev_close": 306.0,
+   "pct": 0.065,
+   "low_pct": -1.765,
+   "rel": -0.316,
+   "vol_ratio": 3.01,
+   "dividend": null
+  },
+  {
+   "ticker": "SOF.BR",
+   "price": 276.6,
+   "prev_close": 276.4,
+   "pct": 0.072,
+   "low_pct": -0.217,
+   "rel": -0.309,
+   "vol_ratio": 0.9,
+   "dividend": null
+  },
+  {
+   "ticker": "SOLB.BR",
+   "price": 23.86,
+   "prev_close": 23.84,
+   "pct": 0.084,
+   "low_pct": -1.342,
+   "rel": -0.297,
+   "vol_ratio": 0.83,
+   "dividend": null
+  },
+  {
+   "ticker": "GAMA.L",
+   "price": 1110.0,
+   "prev_close": 1109.0,
+   "pct": 0.09,
+   "low_pct": 0.0,
+   "rel": -0.291,
+   "vol_ratio": 0.82,
+   "dividend": null
+  },
+  {
+   "ticker": "RO.SW",
+   "price": 421.4,
+   "prev_close": 421.0,
+   "pct": 0.095,
+   "low_pct": -0.048,
+   "rel": -0.286,
+   "vol_ratio": 0.77,
+   "dividend": null
+  },
+  {
+   "ticker": "BZU.MI",
+   "price": 45.09,
+   "prev_close": 45.04,
+   "pct": 0.111,
+   "low_pct": -0.977,
+   "rel": -0.27,
+   "vol_ratio": 0.61,
+   "dividend": null
+  },
+  {
+   "ticker": "MTX.DE",
+   "price": 345.0,
+   "prev_close": 344.6,
+   "pct": 0.116,
+   "low_pct": -1.683,
+   "rel": -0.265,
+   "vol_ratio": 1.13,
+   "dividend": null
+  },
+  {
+   "ticker": "RWE.DE",
+   "price": 60.96,
+   "prev_close": 60.88,
+   "pct": 0.131,
+   "low_pct": -1.281,
+   "rel": -0.25,
+   "vol_ratio": 0.95,
+   "dividend": null
+  },
+  {
+   "ticker": "LGEN.L",
+   "price": 300.8,
+   "prev_close": 300.4,
+   "pct": 0.133,
+   "low_pct": -0.133,
+   "rel": -0.248,
+   "vol_ratio": 0.58,
+   "dividend": null
+  },
+  {
+   "ticker": "QIA.DE",
+   "price": 45.3,
+   "prev_close": 45.23,
+   "pct": 0.155,
+   "low_pct": 0.055,
+   "rel": -0.226,
+   "vol_ratio": 0.6,
+   "dividend": null
+  },
+  {
+   "ticker": "HER.MI",
+   "price": 3.734,
+   "prev_close": 3.728,
+   "pct": 0.161,
+   "low_pct": 0.161,
+   "rel": -0.22,
+   "vol_ratio": 1.11,
+   "dividend": null
+  },
+  {
+   "ticker": "BAS.DE",
+   "price": 51.14,
+   "prev_close": 51.05,
+   "pct": 0.176,
+   "low_pct": -0.588,
+   "rel": -0.205,
+   "vol_ratio": 0.61,
+   "dividend": null
+  },
+  {
+   "ticker": "BLND.L",
+   "price": 428.2,
+   "prev_close": 427.4,
+   "pct": 0.187,
+   "low_pct": 0.094,
+   "rel": -0.194,
+   "vol_ratio": 0.73,
+   "dividend": null
+  },
+  {
+   "ticker": "FHZN.SW",
+   "price": 212.4,
+   "prev_close": 212.0,
+   "pct": 0.189,
+   "low_pct": 0.094,
+   "rel": -0.193,
+   "vol_ratio": 0.98,
+   "dividend": null
+  },
+  {
+   "ticker": "MTO.L",
+   "price": 210.0,
+   "prev_close": 209.6,
+   "pct": 0.191,
+   "low_pct": -0.286,
+   "rel": -0.19,
+   "vol_ratio": 0.34,
+   "dividend": null
+  },
+  {
+   "ticker": "COL.MC",
+   "price": 5.015,
+   "prev_close": 5.005,
+   "pct": 0.2,
+   "low_pct": -0.5,
+   "rel": -0.181,
+   "vol_ratio": 1.06,
+   "dividend": null
+  },
+  {
+   "ticker": "SPI.L",
+   "price": 250.0,
+   "prev_close": 249.5,
+   "pct": 0.2,
+   "low_pct": 0.0,
+   "rel": -0.181,
+   "vol_ratio": 1.0,
+   "dividend": null
+  },
+  {
+   "ticker": "BOSS.DE",
+   "price": 37.98,
+   "prev_close": 37.9,
+   "pct": 0.211,
+   "low_pct": -0.158,
+   "rel": -0.17,
+   "vol_ratio": 0.63,
+   "dividend": null
+  },
+  {
+   "ticker": "IPN.PA",
+   "price": 182.6,
+   "prev_close": 182.2,
+   "pct": 0.22,
+   "low_pct": -0.549,
+   "rel": -0.162,
+   "vol_ratio": 0.75,
+   "dividend": null
+  },
+  {
+   "ticker": "VIE.PA",
+   "price": 35.71,
+   "prev_close": 35.63,
+   "pct": 0.225,
+   "low_pct": -0.196,
+   "rel": -0.157,
+   "vol_ratio": 0.98,
+   "dividend": null
+  },
+  {
+   "ticker": "RED.MC",
+   "price": 16.92,
+   "prev_close": 16.88,
+   "pct": 0.237,
+   "low_pct": 0.059,
+   "rel": -0.144,
+   "vol_ratio": 0.44,
+   "dividend": null
+  },
+  {
+   "ticker": "MUV2.DE",
+   "price": 571.4,
+   "prev_close": 570.0,
+   "pct": 0.246,
+   "low_pct": -2.561,
+   "rel": -0.136,
+   "vol_ratio": 1.14,
+   "dividend": null
+  },
+  {
+   "ticker": "MAP.MC",
+   "price": 4.058,
+   "prev_close": 4.048,
+   "pct": 0.247,
+   "low_pct": -0.296,
+   "rel": -0.134,
+   "vol_ratio": 0.76,
+   "dividend": null
+  },
+  {
+   "ticker": "BAB.L",
+   "price": 1179.0,
+   "prev_close": 1176.0,
+   "pct": 0.255,
+   "low_pct": -1.19,
+   "rel": -0.126,
+   "vol_ratio": 1.36,
+   "dividend": null
+  },
+  {
+   "ticker": "MEL.MC",
+   "price": 11.74,
+   "prev_close": 11.71,
+   "pct": 0.256,
+   "low_pct": -0.342,
+   "rel": -0.125,
+   "vol_ratio": 1.08,
+   "dividend": null
+  },
+  {
+   "ticker": "CNA.L",
+   "price": 155.7,
+   "prev_close": 155.3,
+   "pct": 0.258,
+   "low_pct": -0.258,
+   "rel": -0.124,
+   "vol_ratio": 0.66,
+   "dividend": null
+  },
+  {
+   "ticker": "ADS.DE",
+   "price": 171.6,
+   "prev_close": 171.15,
+   "pct": 0.263,
+   "low_pct": -0.263,
+   "rel": -0.118,
+   "vol_ratio": 0.92,
+   "dividend": null
+  },
+  {
+   "ticker": "SOON.SW",
+   "price": 300.4,
+   "prev_close": 299.6,
+   "pct": 0.267,
+   "low_pct": -0.401,
+   "rel": -0.114,
+   "vol_ratio": 0.61,
+   "dividend": null
+  },
+  {
+   "ticker": "CON.DE",
+   "price": 73.78,
+   "prev_close": 73.58,
+   "pct": 0.272,
+   "low_pct": -0.516,
+   "rel": -0.109,
+   "vol_ratio": 0.85,
+   "dividend": null
+  },
+  {
+   "ticker": "VER.VI",
+   "price": 72.65,
+   "prev_close": 72.45,
+   "pct": 0.276,
+   "low_pct": -0.69,
+   "rel": -0.105,
+   "vol_ratio": 0.57,
+   "dividend": null
+  },
+  {
+   "ticker": "AED.BR",
+   "price": 68.0,
+   "prev_close": 67.8,
+   "pct": 0.295,
+   "low_pct": 0.074,
+   "rel": -0.086,
+   "vol_ratio": 0.7,
+   "dividend": null
+  },
+  {
+   "ticker": "III.L",
+   "price": 2686.0,
+   "prev_close": 2678.0,
+   "pct": 0.299,
+   "low_pct": -0.261,
+   "rel": -0.082,
+   "vol_ratio": 0.82,
+   "dividend": null
+  },
+  {
+   "ticker": "WDP.BR",
+   "price": 19.95,
+   "prev_close": 19.89,
+   "pct": 0.302,
+   "low_pct": -0.151,
+   "rel": -0.08,
+   "vol_ratio": 0.95,
+   "dividend": null
+  },
+  {
+   "ticker": "UTG.L",
+   "price": 465.0,
+   "prev_close": 463.6,
+   "pct": 0.302,
+   "low_pct": -0.259,
+   "rel": -0.079,
+   "vol_ratio": 0.93,
+   "dividend": null
+  },
+  {
+   "ticker": "PAH3.DE",
+   "price": 23.19,
+   "prev_close": 23.12,
+   "pct": 0.303,
+   "low_pct": -0.908,
+   "rel": -0.078,
+   "vol_ratio": 0.72,
+   "dividend": null
+  },
+  {
+   "ticker": "DNB.OL",
+   "price": 326.5,
+   "prev_close": 325.5,
+   "pct": 0.307,
+   "low_pct": -0.215,
+   "rel": -0.074,
+   "vol_ratio": 0.94,
+   "dividend": null
+  },
+  {
+   "ticker": "ABF.L",
+   "price": 1955.5,
+   "prev_close": 1949.5,
+   "pct": 0.308,
+   "low_pct": -1.795,
+   "rel": -0.073,
+   "vol_ratio": 0.94,
+   "dividend": null
+  },
+  {
+   "ticker": "KENDR.AS",
+   "price": 18.58,
+   "prev_close": 18.52,
+   "pct": 0.324,
+   "low_pct": -1.188,
+   "rel": -0.057,
+   "vol_ratio": 0.48,
+   "dividend": null
+  },
+  {
+   "ticker": "AGS.BR",
+   "price": 76.75,
+   "prev_close": 76.5,
+   "pct": 0.327,
+   "low_pct": -0.261,
+   "rel": -0.054,
+   "vol_ratio": 0.48,
+   "dividend": null
+  },
+  {
+   "ticker": "LOGN.SW",
+   "price": 84.74,
+   "prev_close": 84.46,
+   "pct": 0.332,
+   "low_pct": -0.663,
+   "rel": -0.05,
+   "vol_ratio": 0.5,
+   "dividend": null
+  },
+  {
+   "ticker": "TRN.MI",
+   "price": 9.64,
+   "prev_close": 9.608,
+   "pct": 0.333,
+   "low_pct": 0.333,
+   "rel": -0.048,
+   "vol_ratio": 0.72,
+   "dividend": null
+  },
+  {
+   "ticker": "ENGI.PA",
+   "price": 26.32,
+   "prev_close": 26.23,
+   "pct": 0.343,
+   "low_pct": 0.343,
+   "rel": -0.038,
+   "vol_ratio": 0.82,
+   "dividend": null
+  },
+  {
+   "ticker": "RMS.PA",
+   "price": 1301.0,
+   "prev_close": 1296.5,
+   "pct": 0.347,
+   "low_pct": -0.656,
+   "rel": -0.034,
+   "vol_ratio": 0.61,
+   "dividend": null
+  },
+  {
+   "ticker": "G1A.DE",
+   "price": 71.9,
+   "prev_close": 71.65,
+   "pct": 0.349,
+   "low_pct": -0.419,
+   "rel": -0.032,
+   "vol_ratio": 0.61,
+   "dividend": null
+  },
+  {
+   "ticker": "LAND.L",
+   "price": 687.5,
+   "prev_close": 685.0,
+   "pct": 0.365,
+   "low_pct": 0.146,
+   "rel": -0.016,
+   "vol_ratio": 0.7,
+   "dividend": null
+  },
+  {
+   "ticker": "EVK.DE",
+   "price": 19.15,
+   "prev_close": 19.08,
+   "pct": 0.367,
+   "low_pct": -0.891,
+   "rel": -0.014,
+   "vol_ratio": 0.5,
+   "dividend": null
+  },
+  {
+   "ticker": "ASHM.L",
+   "price": 187.8,
+   "prev_close": 187.1,
+   "pct": 0.374,
+   "low_pct": -0.748,
+   "rel": -0.007,
+   "vol_ratio": 0.42,
+   "dividend": null
+  },
+  {
+   "ticker": "INDU-C.ST",
+   "price": 532.8,
+   "prev_close": 530.8,
+   "pct": 0.377,
+   "low_pct": -1.281,
+   "rel": -0.004,
+   "vol_ratio": 0.88,
+   "dividend": null
+  },
+  {
+   "ticker": "AMS.MC",
+   "price": 63.22,
+   "prev_close": 62.98,
+   "pct": 0.381,
+   "low_pct": -0.603,
+   "rel": -0.0,
+   "vol_ratio": 0.82,
+   "dividend": null
+  },
+  {
+   "ticker": "BWY.L",
+   "price": 2106.0,
+   "prev_close": 2098.0,
+   "pct": 0.381,
+   "low_pct": -0.763,
+   "rel": 0.0,
+   "vol_ratio": 1.34,
+   "dividend": null
+  },
+  {
+   "ticker": "SGRO.L",
+   "price": 933.4,
+   "prev_close": 929.8,
+   "pct": 0.387,
+   "low_pct": -0.151,
+   "rel": 0.006,
+   "vol_ratio": 0.67,
+   "dividend": null
+  },
+  {
+   "ticker": "PRU.L",
+   "price": 968.6,
+   "prev_close": 964.8,
+   "pct": 0.394,
+   "low_pct": -0.29,
+   "rel": 0.013,
+   "vol_ratio": 0.74,
+   "dividend": null
+  },
+  {
+   "ticker": "KESKOB.HE",
+   "price": 25.3,
+   "prev_close": 25.2,
+   "pct": 0.397,
+   "low_pct": -0.397,
+   "rel": 0.016,
+   "vol_ratio": 0.86,
+   "dividend": null
+  },
+  {
+   "ticker": "LI.PA",
+   "price": 39.4,
+   "prev_close": 39.24,
+   "pct": 0.408,
+   "low_pct": 0.357,
+   "rel": 0.027,
+   "vol_ratio": 0.6,
+   "dividend": null
+  },
+  {
+   "ticker": "SECU-B.ST",
+   "price": 167.2,
+   "prev_close": 166.5,
+   "pct": 0.42,
+   "low_pct": 0.3,
+   "rel": 0.039,
+   "vol_ratio": 1.02,
+   "dividend": null
+  },
+  {
+   "ticker": "BVI.PA",
+   "price": 32.76,
+   "prev_close": 32.62,
+   "pct": 0.429,
+   "low_pct": 0.429,
+   "rel": 0.048,
+   "vol_ratio": 0.91,
+   "dividend": null
+  },
+  {
+   "ticker": "DHL.DE",
+   "price": 59.8,
+   "prev_close": 59.54,
+   "pct": 0.437,
+   "low_pct": -0.034,
+   "rel": 0.055,
+   "vol_ratio": 0.64,
+   "dividend": null
+  },
+  {
+   "ticker": "NTGY.MC",
+   "price": 31.74,
+   "prev_close": 31.6,
+   "pct": 0.443,
+   "low_pct": -0.316,
+   "rel": 0.062,
+   "vol_ratio": 1.04,
+   "dividend": null
+  },
+  {
+   "ticker": "COR.LS",
+   "price": 6.76,
+   "prev_close": 6.73,
+   "pct": 0.446,
+   "low_pct": -0.743,
+   "rel": 0.065,
+   "vol_ratio": 1.45,
+   "dividend": null
+  },
+  {
+   "ticker": "TEL.OL",
+   "price": 133.7,
+   "prev_close": 133.1,
+   "pct": 0.451,
+   "low_pct": 0.15,
+   "rel": 0.07,
+   "vol_ratio": 0.86,
+   "dividend": null
+  },
+  {
+   "ticker": "SIX2.DE",
+   "price": 76.0,
+   "prev_close": 75.65,
+   "pct": 0.463,
+   "low_pct": -0.595,
+   "rel": 0.081,
+   "vol_ratio": 0.66,
+   "dividend": null
+  },
+  {
+   "ticker": "IBE.MC",
+   "price": 23.82,
+   "prev_close": 23.71,
+   "pct": 0.464,
+   "low_pct": 0.042,
+   "rel": 0.083,
+   "vol_ratio": 1.13,
+   "dividend": null
+  },
+  {
+   "ticker": "EDP.LS",
+   "price": 5.184,
+   "prev_close": 5.16,
+   "pct": 0.465,
+   "low_pct": -0.388,
+   "rel": 0.084,
+   "vol_ratio": 0.63,
+   "dividend": null
+  },
+  {
+   "ticker": "SHB-A.ST",
+   "price": 160.15,
+   "prev_close": 159.4,
+   "pct": 0.471,
+   "low_pct": -0.282,
+   "rel": 0.089,
+   "vol_ratio": 1.11,
+   "dividend": null
+  },
+  {
+   "ticker": "ABI.BR",
+   "price": 72.42,
+   "prev_close": 72.08,
+   "pct": 0.472,
+   "low_pct": -0.194,
+   "rel": 0.09,
+   "vol_ratio": 0.74,
+   "dividend": null
+  },
+  {
+   "ticker": "VOD.L",
+   "price": 106.2,
+   "prev_close": 105.7,
+   "pct": 0.473,
+   "low_pct": -0.851,
+   "rel": 0.092,
+   "vol_ratio": 0.9,
+   "dividend": null
+  },
+  {
+   "ticker": "GFC.PA",
+   "price": 63.5,
+   "prev_close": 63.2,
+   "pct": 0.475,
+   "low_pct": -0.079,
+   "rel": 0.093,
+   "vol_ratio": 0.79,
+   "dividend": null
+  },
+  {
+   "ticker": "AV.L",
+   "price": 758.0,
+   "prev_close": 754.4,
+   "pct": 0.477,
+   "low_pct": -0.053,
+   "rel": 0.096,
+   "vol_ratio": 1.04,
+   "dividend": null
+  },
+  {
+   "ticker": "MNDI.L",
+   "price": 778.6,
+   "prev_close": 774.6,
+   "pct": 0.516,
+   "low_pct": -0.361,
+   "rel": 0.135,
+   "vol_ratio": 1.43,
+   "dividend": null
+  },
+  {
+   "ticker": "LONN.SW",
+   "price": 692.2,
+   "prev_close": 688.6,
+   "pct": 0.523,
+   "low_pct": 0.465,
+   "rel": 0.142,
+   "vol_ratio": 1.03,
+   "dividend": null
+  },
+  {
+   "ticker": "VOLV-B.ST",
+   "price": 345.3,
+   "prev_close": 343.5,
+   "pct": 0.524,
+   "low_pct": -1.194,
+   "rel": 0.143,
+   "vol_ratio": 0.9,
+   "dividend": null
+  },
+  {
+   "ticker": "DTG.DE",
+   "price": 45.99,
+   "prev_close": 45.75,
+   "pct": 0.525,
+   "low_pct": -0.284,
+   "rel": 0.143,
+   "vol_ratio": 0.91,
+   "dividend": null
+  },
+  {
+   "ticker": "CA.PA",
+   "price": 13.83,
+   "prev_close": 13.755,
+   "pct": 0.545,
+   "low_pct": -0.036,
+   "rel": 0.164,
+   "vol_ratio": 0.93,
+   "dividend": null
+  },
+  {
+   "ticker": "SHB-B.ST",
+   "price": 251.2,
+   "prev_close": 249.8,
+   "pct": 0.56,
+   "low_pct": -0.4,
+   "rel": 0.179,
+   "vol_ratio": 0.64,
+   "dividend": null
+  },
+  {
+   "ticker": "ASRNL.AS",
+   "price": 81.86,
+   "prev_close": 81.4,
+   "pct": 0.565,
+   "low_pct": -0.295,
+   "rel": 0.184,
+   "vol_ratio": 1.08,
+   "dividend": null
+  },
+  {
+   "ticker": "CSN.L",
+   "price": 345.0,
+   "prev_close": 343.0,
+   "pct": 0.583,
+   "low_pct": -0.437,
+   "rel": 0.202,
+   "vol_ratio": 0.37,
+   "dividend": null
+  },
+  {
+   "ticker": "INF.L",
+   "price": 890.2,
+   "prev_close": 885.0,
+   "pct": 0.588,
+   "low_pct": -0.09,
+   "rel": 0.206,
+   "vol_ratio": 0.41,
+   "dividend": null
+  },
+  {
+   "ticker": "SCA-B.ST",
+   "price": 111.2,
+   "prev_close": 110.55,
+   "pct": 0.588,
+   "low_pct": -0.045,
+   "rel": 0.207,
+   "vol_ratio": 0.67,
+   "dividend": null
+  },
+  {
+   "ticker": "SY1.DE",
+   "price": 99.0,
+   "prev_close": 98.42,
+   "pct": 0.589,
+   "low_pct": 0.345,
+   "rel": 0.208,
+   "vol_ratio": 0.64,
+   "dividend": null
+  },
+  {
+   "ticker": "ML.PA",
+   "price": 32.39,
+   "prev_close": 32.2,
+   "pct": 0.59,
+   "low_pct": -0.59,
+   "rel": 0.209,
+   "vol_ratio": 0.96,
+   "dividend": null
+  },
+  {
+   "ticker": "BYG.L",
+   "price": 922.5,
+   "prev_close": 917.0,
+   "pct": 0.6,
+   "low_pct": -2.399,
+   "rel": 0.219,
+   "vol_ratio": 0.47,
+   "dividend": null
+  },
+  {
+   "ticker": "GBLB.BR",
+   "price": 81.9,
+   "prev_close": 81.4,
+   "pct": 0.614,
+   "low_pct": -0.307,
+   "rel": 0.233,
+   "vol_ratio": 0.76,
+   "dividend": null
+  },
+  {
+   "ticker": "HO.PA",
+   "price": 260.3,
+   "prev_close": 258.7,
+   "pct": 0.618,
+   "low_pct": -0.618,
+   "rel": 0.237,
+   "vol_ratio": 1.24,
+   "dividend": null
+  },
+  {
+   "ticker": "RENE.LS",
+   "price": 4.0,
+   "prev_close": 3.975,
+   "pct": 0.629,
+   "low_pct": 0.629,
+   "rel": 0.248,
+   "vol_ratio": 1.08,
+   "dividend": null
+  },
+  {
+   "ticker": "PGHN.SW",
+   "price": 634.6,
+   "prev_close": 630.6,
+   "pct": 0.634,
+   "low_pct": 0.381,
+   "rel": 0.253,
+   "vol_ratio": 0.82,
+   "dividend": null
+  },
+  {
+   "ticker": "GALP.LS",
+   "price": 18.95,
+   "prev_close": 18.83,
+   "pct": 0.637,
+   "low_pct": 0.053,
+   "rel": 0.256,
+   "vol_ratio": 0.66,
+   "dividend": null
+  },
+  {
+   "ticker": "MBG.DE",
+   "price": 37.48,
+   "prev_close": 37.235,
+   "pct": 0.658,
+   "low_pct": -0.107,
+   "rel": 0.277,
+   "vol_ratio": 0.8,
+   "dividend": null
+  },
+  {
+   "ticker": "TW.L",
+   "price": 72.66,
+   "prev_close": 72.18,
+   "pct": 0.665,
+   "low_pct": -1.496,
+   "rel": 0.284,
+   "vol_ratio": 0.65,
+   "dividend": null
+  },
+  {
+   "ticker": "SCHP.SW",
+   "price": 302.2,
+   "prev_close": 300.2,
+   "pct": 0.666,
+   "low_pct": -0.133,
+   "rel": 0.285,
+   "vol_ratio": 0.57,
+   "dividend": null
+  },
+  {
+   "ticker": "VNA.DE",
+   "price": 18.08,
+   "prev_close": 17.96,
+   "pct": 0.668,
+   "low_pct": 0.501,
+   "rel": 0.287,
+   "vol_ratio": 0.82,
+   "dividend": null
+  },
+  {
+   "ticker": "SRG.MI",
+   "price": 6.258,
+   "prev_close": 6.216,
+   "pct": 0.676,
+   "low_pct": 0.322,
+   "rel": 0.294,
+   "vol_ratio": 0.56,
+   "dividend": null
+  },
+  {
+   "ticker": "NVG.LS",
+   "price": 2.972,
+   "prev_close": 2.952,
+   "pct": 0.678,
+   "low_pct": -0.678,
+   "rel": 0.296,
+   "vol_ratio": 0.66,
+   "dividend": null
+  },
+  {
+   "ticker": "SPSN.SW",
+   "price": 133.6,
+   "prev_close": 132.7,
+   "pct": 0.678,
+   "low_pct": 0.452,
+   "rel": 0.297,
+   "vol_ratio": 1.0,
+   "dividend": null
+  },
+  {
+   "ticker": "G.MI",
+   "price": 44.42,
+   "prev_close": 44.12,
+   "pct": 0.68,
+   "low_pct": 0.181,
+   "rel": 0.299,
+   "vol_ratio": 0.9,
+   "dividend": null
+  },
+  {
+   "ticker": "ESSITY-B.ST",
+   "price": 292.7,
+   "prev_close": 290.7,
+   "pct": 0.688,
+   "low_pct": 0.482,
+   "rel": 0.307,
+   "vol_ratio": 1.06,
+   "dividend": null
+  },
+  {
+   "ticker": "GRI.L",
+   "price": 175.0,
+   "prev_close": 173.8,
+   "pct": 0.69,
+   "low_pct": -0.403,
+   "rel": 0.309,
+   "vol_ratio": 0.91,
+   "dividend": null
+  },
+  {
+   "ticker": "KIE.L",
+   "price": 319.0,
+   "prev_close": 316.8,
+   "pct": 0.694,
+   "low_pct": -1.641,
+   "rel": 0.313,
+   "vol_ratio": 0.69,
+   "dividend": null
+  },
+  {
+   "ticker": "ARCAD.AS",
+   "price": 48.68,
+   "prev_close": 48.34,
+   "pct": 0.703,
+   "low_pct": -0.621,
+   "rel": 0.322,
+   "vol_ratio": 0.83,
+   "dividend": null
+  },
+  {
+   "ticker": "MNG.L",
+   "price": 329.2,
+   "prev_close": 326.9,
+   "pct": 0.704,
+   "low_pct": -1.499,
+   "rel": 0.322,
+   "vol_ratio": 0.79,
+   "dividend": null
+  },
+  {
+   "ticker": "ALV.DE",
+   "price": 467.5,
+   "prev_close": 464.2,
+   "pct": 0.711,
+   "low_pct": -0.194,
+   "rel": 0.33,
+   "vol_ratio": 0.7,
+   "dividend": null
+  },
+  {
+   "ticker": "IMB.L",
+   "price": 3596.0,
+   "prev_close": 3570.0,
+   "pct": 0.728,
+   "low_pct": -0.952,
+   "rel": 0.347,
+   "vol_ratio": 0.46,
+   "dividend": null
+  },
+  {
+   "ticker": "PNN.L",
+   "price": 357.0,
+   "prev_close": 354.4,
+   "pct": 0.734,
+   "low_pct": -0.451,
+   "rel": 0.352,
+   "vol_ratio": 0.99,
+   "dividend": null
+  },
+  {
+   "ticker": "TLX.DE",
+   "price": 137.2,
+   "prev_close": 136.2,
+   "pct": 0.734,
+   "low_pct": -1.762,
+   "rel": 0.353,
+   "vol_ratio": 0.91,
+   "dividend": null
+  },
+  {
+   "ticker": "ENEL.MI",
+   "price": 9.954,
+   "prev_close": 9.881,
+   "pct": 0.739,
+   "low_pct": 0.162,
+   "rel": 0.358,
+   "vol_ratio": 0.89,
+   "dividend": null
+  },
+  {
+   "ticker": "ELE.MC",
+   "price": 44.71,
+   "prev_close": 44.38,
+   "pct": 0.744,
+   "low_pct": 0.045,
+   "rel": 0.362,
+   "vol_ratio": 0.83,
+   "dividend": null
+  },
+  {
+   "ticker": "ECMPA.AS",
+   "price": 27.05,
+   "prev_close": 26.85,
+   "pct": 0.745,
+   "low_pct": 0.186,
+   "rel": 0.364,
+   "vol_ratio": 1.21,
+   "dividend": null
+  },
+  {
+   "ticker": "SBRY.L",
+   "price": 337.1,
+   "prev_close": 334.6,
+   "pct": 0.747,
+   "low_pct": -0.12,
+   "rel": 0.366,
+   "vol_ratio": 0.96,
+   "dividend": null
+  },
+  {
+   "ticker": "POLN.L",
+   "price": 937.0,
+   "prev_close": 930.0,
+   "pct": 0.753,
+   "low_pct": 0.108,
+   "rel": 0.371,
+   "vol_ratio": 1.3,
+   "dividend": null
+  },
+  {
+   "ticker": "LRE.L",
+   "price": 669.0,
+   "prev_close": 664.0,
+   "pct": 0.753,
+   "low_pct": -0.301,
+   "rel": 0.372,
+   "vol_ratio": 0.5,
+   "dividend": null
+  },
+  {
+   "ticker": "NEDAP.AS",
+   "price": 93.5,
+   "prev_close": 92.8,
+   "pct": 0.754,
+   "low_pct": -0.862,
+   "rel": 0.373,
+   "vol_ratio": 0.64,
+   "dividend": null
+  },
+  {
+   "ticker": "FRA.DE",
+   "price": 66.45,
+   "prev_close": 65.95,
+   "pct": 0.758,
+   "low_pct": 0.227,
+   "rel": 0.377,
+   "vol_ratio": 0.6,
+   "dividend": null
+  },
+  {
+   "ticker": "CS.PA",
+   "price": 46.39,
+   "prev_close": 46.04,
+   "pct": 0.76,
+   "low_pct": 0.109,
+   "rel": 0.379,
+   "vol_ratio": 1.02,
+   "dividend": null
+  },
+  {
+   "ticker": "GET.PA",
+   "price": 20.92,
+   "prev_close": 20.76,
+   "pct": 0.771,
+   "low_pct": 0.482,
+   "rel": 0.39,
+   "vol_ratio": 0.68,
+   "dividend": null
+  },
+  {
+   "ticker": "UNI.MI",
+   "price": 25.9,
+   "prev_close": 25.7,
+   "pct": 0.778,
+   "low_pct": -0.584,
+   "rel": 0.397,
+   "vol_ratio": 0.69,
+   "dividend": null
+  },
+  {
+   "ticker": "SALM.OL",
+   "price": 576.5,
+   "prev_close": 572.0,
+   "pct": 0.787,
+   "low_pct": -0.437,
+   "rel": 0.406,
+   "vol_ratio": 1.45,
+   "dividend": null
+  },
+  {
+   "ticker": "GAW.L",
+   "price": 16570.0,
+   "prev_close": 16440.0,
+   "pct": 0.791,
+   "low_pct": -0.821,
+   "rel": 0.41,
+   "vol_ratio": 0.66,
+   "dividend": null
+  },
+  {
+   "ticker": "FNTN.DE",
+   "price": 25.42,
+   "prev_close": 25.22,
+   "pct": 0.793,
+   "low_pct": 0.238,
+   "rel": 0.412,
+   "vol_ratio": 0.51,
+   "dividend": null
+  },
+  {
+   "ticker": "JMT.LS",
+   "price": 18.97,
+   "prev_close": 18.82,
+   "pct": 0.797,
+   "low_pct": -1.222,
+   "rel": 0.416,
+   "vol_ratio": 0.91,
+   "dividend": null
+  },
+  {
+   "ticker": "HOLN.SW",
+   "price": 77.4,
+   "prev_close": 76.76,
+   "pct": 0.834,
+   "low_pct": 0.0,
+   "rel": 0.453,
+   "vol_ratio": 2.09,
+   "dividend": null
+  },
+  {
+   "ticker": "MONT.BR",
+   "price": 72.3,
+   "prev_close": 71.7,
+   "pct": 0.837,
+   "low_pct": 0.279,
+   "rel": 0.456,
+   "vol_ratio": 0.6,
+   "dividend": null
+  },
+  {
+   "ticker": "PFD.L",
+   "price": 189.8,
+   "prev_close": 188.2,
+   "pct": 0.85,
+   "low_pct": -3.826,
+   "rel": 0.469,
+   "vol_ratio": 1.18,
+   "dividend": null
+  },
+  {
+   "ticker": "BEI.DE",
+   "price": 82.18,
+   "prev_close": 81.48,
+   "pct": 0.859,
+   "low_pct": 0.859,
+   "rel": 0.478,
+   "vol_ratio": 0.59,
+   "dividend": null
+  },
+  {
+   "ticker": "TEP.L",
+   "price": 816.0,
+   "prev_close": 809.0,
+   "pct": 0.865,
+   "low_pct": -0.124,
+   "rel": 0.484,
+   "vol_ratio": 0.46,
+   "dividend": null
+  },
+  {
+   "ticker": "SGSN.SW",
+   "price": 104.75,
+   "prev_close": 103.85,
+   "pct": 0.867,
+   "low_pct": 0.674,
+   "rel": 0.485,
+   "vol_ratio": 0.61,
+   "dividend": null
+  },
+  {
+   "ticker": "BA.L",
+   "price": 2079.0,
+   "prev_close": 2061.0,
+   "pct": 0.873,
+   "low_pct": 0.194,
+   "rel": 0.492,
+   "vol_ratio": 1.0,
+   "dividend": null
+  },
+  {
+   "ticker": "SRE.L",
+   "price": 97.9,
+   "prev_close": 97.05,
+   "pct": 0.876,
+   "low_pct": -0.67,
+   "rel": 0.495,
+   "vol_ratio": 0.29,
+   "dividend": null
+  },
+  {
+   "ticker": "INDT.ST",
+   "price": 275.0,
+   "prev_close": 272.6,
+   "pct": 0.88,
+   "low_pct": -1.321,
+   "rel": 0.499,
+   "vol_ratio": 0.61,
+   "dividend": null
+  },
+  {
+   "ticker": "DNLM.L",
+   "price": 851.5,
+   "prev_close": 844.0,
+   "pct": 0.889,
+   "low_pct": -0.37,
+   "rel": 0.507,
+   "vol_ratio": 0.38,
+   "dividend": null
+  },
+  {
+   "ticker": "COLR.BR",
+   "price": 38.28,
+   "prev_close": 37.94,
+   "pct": 0.896,
+   "low_pct": 0.474,
+   "rel": 0.515,
+   "vol_ratio": 0.86,
+   "dividend": null
+  },
+  {
+   "ticker": "RAT.L",
+   "price": 1798.0,
+   "prev_close": 1782.0,
+   "pct": 0.898,
+   "low_pct": -0.337,
+   "rel": 0.517,
+   "vol_ratio": 0.53,
+   "dividend": null
+  },
+  {
+   "ticker": "TCAP.L",
+   "price": 321.4,
+   "prev_close": 318.4,
+   "pct": 0.942,
+   "low_pct": -0.127,
+   "rel": 0.561,
+   "vol_ratio": 0.3,
+   "dividend": null
+  },
+  {
+   "ticker": "SSE.L",
+   "price": 2771.0,
+   "prev_close": 2745.0,
+   "pct": 0.947,
+   "low_pct": 0.036,
+   "rel": 0.566,
+   "vol_ratio": 0.97,
+   "dividend": null
+  },
+  {
+   "ticker": "LSG.OL",
+   "price": 44.66,
+   "prev_close": 44.24,
+   "pct": 0.949,
+   "low_pct": -0.09,
+   "rel": 0.568,
+   "vol_ratio": 0.75,
+   "dividend": null
+  },
+  {
+   "ticker": "PLUS.L",
+   "price": 3396.0,
+   "prev_close": 3364.0,
+   "pct": 0.951,
+   "low_pct": -0.357,
+   "rel": 0.57,
+   "vol_ratio": 0.63,
+   "dividend": null
+  },
+  {
+   "ticker": "SGO.PA",
+   "price": 75.5,
+   "prev_close": 74.78,
+   "pct": 0.963,
+   "low_pct": -0.776,
+   "rel": 0.582,
+   "vol_ratio": 0.88,
+   "dividend": null
+  },
+  {
+   "ticker": "SLHN.SW",
+   "price": 983.2,
+   "prev_close": 973.8,
+   "pct": 0.965,
+   "low_pct": 0.575,
+   "rel": 0.584,
+   "vol_ratio": 0.82,
+   "dividend": null
+  },
+  {
+   "ticker": "GMAB.CO",
+   "price": 4174.0,
+   "prev_close": 4134.0,
+   "pct": 0.968,
+   "low_pct": -0.701,
+   "rel": 0.586,
+   "vol_ratio": 0.7,
+   "dividend": null
+  },
+  {
+   "ticker": "BMY.L",
+   "price": 626.0,
+   "prev_close": 620.0,
+   "pct": 0.968,
+   "low_pct": -0.323,
+   "rel": 0.587,
+   "vol_ratio": 0.43,
+   "dividend": null
+  },
+  {
+   "ticker": "ENG.MC",
+   "price": 18.73,
+   "prev_close": 18.55,
+   "pct": 0.97,
+   "low_pct": 0.485,
+   "rel": 0.589,
+   "vol_ratio": 2.36,
+   "dividend": null
+  },
+  {
+   "ticker": "IG.MI",
+   "price": 9.332,
+   "prev_close": 9.242,
+   "pct": 0.974,
+   "low_pct": 0.151,
+   "rel": 0.593,
+   "vol_ratio": 0.79,
+   "dividend": null
+  },
+  {
+   "ticker": "BOWL.L",
+   "price": 254.0,
+   "prev_close": 251.5,
+   "pct": 0.994,
+   "low_pct": -0.596,
+   "rel": 0.613,
+   "vol_ratio": 0.66,
+   "dividend": null
+  },
+  {
+   "ticker": "QLT.L",
+   "price": 192.5,
+   "prev_close": 190.6,
+   "pct": 0.997,
+   "low_pct": -0.42,
+   "rel": 0.616,
+   "vol_ratio": 0.46,
+   "dividend": null
+  },
+  {
+   "ticker": "ORK.OL",
+   "price": 110.7,
+   "prev_close": 109.6,
+   "pct": 1.004,
+   "low_pct": 0.365,
+   "rel": 0.622,
+   "vol_ratio": 0.67,
+   "dividend": null
+  },
+  {
+   "ticker": "ASSA-B.ST",
+   "price": 410.5,
+   "prev_close": 406.4,
+   "pct": 1.009,
+   "low_pct": -0.148,
+   "rel": 0.628,
+   "vol_ratio": 0.99,
+   "dividend": null
+  },
+  {
+   "ticker": "SCR.PA",
+   "price": 35.98,
+   "prev_close": 35.62,
+   "pct": 1.011,
+   "low_pct": -2.19,
+   "rel": 0.629,
+   "vol_ratio": 1.54,
+   "dividend": null
+  },
+  {
+   "ticker": "MRK.DE",
+   "price": 159.0,
+   "prev_close": 157.4,
+   "pct": 1.017,
+   "low_pct": 0.191,
+   "rel": 0.635,
+   "vol_ratio": 1.08,
+   "dividend": null
+  },
+  {
+   "ticker": "HEIA.AS",
+   "price": 87.44,
+   "prev_close": 86.56,
+   "pct": 1.017,
+   "low_pct": 0.947,
+   "rel": 0.635,
+   "vol_ratio": 1.01,
+   "dividend": null
+  },
+  {
+   "ticker": "ELISA.HE",
+   "price": 33.46,
+   "prev_close": 33.12,
+   "pct": 1.027,
+   "low_pct": 0.483,
+   "rel": 0.645,
+   "vol_ratio": 0.64,
+   "dividend": null
+  },
+  {
+   "ticker": "SW.PA",
+   "price": 63.85,
+   "prev_close": 63.2,
+   "pct": 1.028,
+   "low_pct": 0.475,
+   "rel": 0.647,
+   "vol_ratio": 0.88,
+   "dividend": null
+  },
+  {
+   "ticker": "BAG.L",
+   "price": 589.0,
+   "prev_close": 583.0,
+   "pct": 1.029,
+   "low_pct": 0.172,
+   "rel": 0.648,
+   "vol_ratio": 1.6,
+   "dividend": null
+  },
+  {
+   "ticker": "SCMN.SW",
+   "price": 685.0,
+   "prev_close": 678.0,
+   "pct": 1.032,
+   "low_pct": 0.737,
+   "rel": 0.651,
+   "vol_ratio": 0.9,
+   "dividend": null
+  },
+  {
+   "ticker": "EDEN.PA",
+   "price": 25.16,
+   "prev_close": 24.9,
+   "pct": 1.044,
+   "low_pct": -0.482,
+   "rel": 0.663,
+   "vol_ratio": 1.11,
+   "dividend": null
+  },
+  {
+   "ticker": "JSG.L",
+   "price": 125.1,
+   "prev_close": 123.8,
+   "pct": 1.05,
+   "low_pct": -0.485,
+   "rel": 0.669,
+   "vol_ratio": 1.11,
+   "dividend": null
+  },
+  {
+   "ticker": "AENA.MC",
+   "price": 28.64,
+   "prev_close": 28.34,
+   "pct": 1.059,
+   "low_pct": 0.423,
+   "rel": 0.677,
+   "vol_ratio": 0.59,
+   "dividend": null
+  },
+  {
+   "ticker": "SIGN.SW",
+   "price": 16.11,
+   "prev_close": 15.94,
+   "pct": 1.067,
+   "low_pct": -0.878,
+   "rel": 0.685,
+   "vol_ratio": 1.09,
+   "dividend": null
+  },
+  {
+   "ticker": "SVT.L",
+   "price": 3368.0,
+   "prev_close": 3332.0,
+   "pct": 1.08,
+   "low_pct": 0.6,
+   "rel": 0.699,
+   "vol_ratio": 1.08,
+   "dividend": null
+  },
+  {
+   "ticker": "CLNX.MC",
+   "price": 25.9,
+   "prev_close": 25.62,
+   "pct": 1.093,
+   "low_pct": 0.195,
+   "rel": 0.712,
+   "vol_ratio": 1.4,
+   "dividend": null
+  },
+  {
+   "ticker": "HNR1.DE",
+   "price": 294.4,
+   "prev_close": 291.2,
+   "pct": 1.099,
+   "low_pct": -2.198,
+   "rel": 0.718,
+   "vol_ratio": 0.73,
+   "dividend": null
+  },
+  {
+   "ticker": "NSIS-B.CO",
+   "price": 459.7,
+   "prev_close": 454.7,
+   "pct": 1.1,
+   "low_pct": 0.506,
+   "rel": 0.718,
+   "vol_ratio": 0.39,
+   "dividend": null
+  },
+  {
+   "ticker": "EOAN.DE",
+   "price": 19.27,
+   "prev_close": 19.06,
+   "pct": 1.102,
+   "low_pct": 0.236,
+   "rel": 0.721,
+   "vol_ratio": 0.87,
+   "dividend": null
+  },
+  {
+   "ticker": "SRP.L",
+   "price": 288.6,
+   "prev_close": 285.4,
+   "pct": 1.121,
+   "low_pct": -0.701,
+   "rel": 0.74,
+   "vol_ratio": 0.77,
+   "dividend": null
+  },
+  {
+   "ticker": "CCEP.L",
+   "price": 9305.0,
+   "prev_close": 9200.0,
+   "pct": 1.141,
+   "low_pct": 0.815,
+   "rel": 0.76,
+   "vol_ratio": 1.39,
+   "dividend": null
+  },
+  {
+   "ticker": "NG.L",
+   "price": 1282.0,
+   "prev_close": 1267.5,
+   "pct": 1.144,
+   "low_pct": 0.552,
+   "rel": 0.763,
+   "vol_ratio": 0.5,
+   "dividend": null
+  },
+  {
+   "ticker": "BREE.L",
+   "price": 317.6,
+   "prev_close": 314.0,
+   "pct": 1.146,
+   "low_pct": -0.382,
+   "rel": 0.765,
+   "vol_ratio": 0.32,
+   "dividend": null
+  },
+  {
+   "ticker": "JDW.L",
+   "price": 1034.0,
+   "prev_close": 1022.0,
+   "pct": 1.174,
+   "low_pct": -0.587,
+   "rel": 0.793,
+   "vol_ratio": 0.19,
+   "dividend": null
+  },
+  {
+   "ticker": "LISN.SW",
+   "price": 85500.0,
+   "prev_close": 84500.0,
+   "pct": 1.183,
+   "low_pct": 0.473,
+   "rel": 0.802,
+   "vol_ratio": 0.65,
+   "dividend": null
+  },
+  {
+   "ticker": "UU.L",
+   "price": 1620.0,
+   "prev_close": 1601.0,
+   "pct": 1.187,
+   "low_pct": 0.75,
+   "rel": 0.806,
+   "vol_ratio": 0.66,
+   "dividend": null
+  },
+  {
+   "ticker": "ORA.PA",
+   "price": 15.15,
+   "prev_close": 14.97,
+   "pct": 1.202,
+   "low_pct": 0.134,
+   "rel": 0.821,
+   "vol_ratio": 0.83,
+   "dividend": null
+  },
+  {
+   "ticker": "HUH1V.HE",
+   "price": 26.9,
+   "prev_close": 26.58,
+   "pct": 1.204,
+   "low_pct": -0.376,
+   "rel": 0.823,
+   "vol_ratio": 0.63,
+   "dividend": null
+  },
+  {
+   "ticker": "BAYN.DE",
+   "price": 55.24,
+   "prev_close": 54.58,
+   "pct": 1.209,
+   "low_pct": 0.11,
+   "rel": 0.828,
+   "vol_ratio": 0.69,
+   "dividend": null
+  },
+  {
+   "ticker": "DTE.DE",
+   "price": 27.42,
+   "prev_close": 27.09,
+   "pct": 1.218,
+   "low_pct": 1.107,
+   "rel": 0.837,
+   "vol_ratio": 0.77,
+   "dividend": null
+  },
+  {
+   "ticker": "LOG.MC",
+   "price": 41.4,
+   "prev_close": 40.9,
+   "pct": 1.222,
+   "low_pct": -0.245,
+   "rel": 0.841,
+   "vol_ratio": 1.34,
+   "dividend": null
+  },
+  {
+   "ticker": "NESN.SW",
+   "price": 88.34,
+   "prev_close": 87.27,
+   "pct": 1.226,
+   "low_pct": 1.031,
+   "rel": 0.845,
+   "vol_ratio": 0.88,
+   "dividend": null
+  },
+  {
+   "ticker": "MONY.L",
+   "price": 230.0,
+   "prev_close": 227.2,
+   "pct": 1.232,
+   "low_pct": -1.365,
+   "rel": 0.851,
+   "vol_ratio": 1.55,
+   "dividend": null
+  },
+  {
+   "ticker": "SYNC.L",
+   "price": 130.0,
+   "prev_close": 128.4,
+   "pct": 1.246,
+   "low_pct": -0.935,
+   "rel": 0.865,
+   "vol_ratio": 0.47,
+   "dividend": null
+  },
+  {
+   "ticker": "DSY.PA",
+   "price": 23.43,
+   "prev_close": 23.14,
+   "pct": 1.253,
+   "low_pct": -1.513,
+   "rel": 0.872,
+   "vol_ratio": 0.85,
+   "dividend": null
+  },
+  {
+   "ticker": "BKG.L",
+   "price": 3068.0,
+   "prev_close": 3030.0,
+   "pct": 1.254,
+   "low_pct": -1.122,
+   "rel": 0.873,
+   "vol_ratio": 0.79,
+   "dividend": null
+  },
+  {
+   "ticker": "RAND.AS",
+   "price": 42.34,
+   "prev_close": 41.81,
+   "pct": 1.268,
+   "low_pct": 0.072,
+   "rel": 0.886,
+   "vol_ratio": 0.95,
+   "dividend": null
+  },
+  {
+   "ticker": "VCT.L",
+   "price": 953.0,
+   "prev_close": 941.0,
+   "pct": 1.275,
+   "low_pct": -2.55,
+   "rel": 0.894,
+   "vol_ratio": 2.81,
+   "dividend": null
+  },
+  {
+   "ticker": "TEF.MC",
+   "price": 3.402,
+   "prev_close": 3.359,
+   "pct": 1.28,
+   "low_pct": 0.06,
+   "rel": 0.899,
+   "vol_ratio": 0.82,
+   "dividend": null
+  },
+  {
+   "ticker": "QQ.L",
+   "price": 514.0,
+   "prev_close": 507.5,
+   "pct": 1.281,
+   "low_pct": -0.591,
+   "rel": 0.9,
+   "vol_ratio": 1.15,
+   "dividend": null
+  },
+  {
+   "ticker": "OIZ.IR",
+   "price": 4.335,
+   "prev_close": 4.28,
+   "pct": 1.285,
+   "low_pct": -0.935,
+   "rel": 0.904,
+   "vol_ratio": 0.07,
+   "dividend": null
+  },
+  {
+   "ticker": "TEL2-B.ST",
+   "price": 161.85,
+   "prev_close": 159.75,
+   "pct": 1.315,
+   "low_pct": 0.626,
+   "rel": 0.933,
+   "vol_ratio": 0.92,
+   "dividend": null
+  },
+  {
+   "ticker": "UMG.AS",
+   "price": 17.52,
+   "prev_close": 17.29,
+   "pct": 1.33,
+   "low_pct": 0.521,
+   "rel": 0.949,
+   "vol_ratio": 0.77,
+   "dividend": null
+  },
+  {
+   "ticker": "HBAN.SW",
+   "price": 228.4,
+   "prev_close": 225.4,
+   "pct": 1.331,
+   "low_pct": 0.177,
+   "rel": 0.95,
+   "vol_ratio": 0.9,
+   "dividend": null
+  },
+  {
+   "ticker": "SEM.LS",
+   "price": 19.52,
+   "prev_close": 19.26,
+   "pct": 1.35,
+   "low_pct": -0.519,
+   "rel": 0.969,
+   "vol_ratio": 1.27,
+   "dividend": null
+  },
+  {
+   "ticker": "HUSQ-B.ST",
+   "price": 32.99,
+   "prev_close": 32.55,
+   "pct": 1.352,
+   "low_pct": -0.737,
+   "rel": 0.971,
+   "vol_ratio": 0.83,
+   "dividend": null
+  },
+  {
+   "ticker": "CWK.L",
+   "price": 5220.0,
+   "prev_close": 5150.0,
+   "pct": 1.359,
+   "low_pct": -0.194,
+   "rel": 0.978,
+   "vol_ratio": 0.91,
+   "dividend": null
+  },
+  {
+   "ticker": "GSK.L",
+   "price": 2007.0,
+   "prev_close": 1980.0,
+   "pct": 1.364,
+   "low_pct": 0.833,
+   "rel": 0.982,
+   "vol_ratio": 0.61,
+   "dividend": null
+  },
+  {
+   "ticker": "TELIA.ST",
+   "price": 51.12,
+   "prev_close": 50.42,
+   "pct": 1.388,
+   "low_pct": 0.595,
+   "rel": 1.007,
+   "vol_ratio": 1.13,
+   "dividend": null
+  },
+  {
+   "ticker": "LEG.DE",
+   "price": 54.7,
+   "prev_close": 53.95,
+   "pct": 1.39,
+   "low_pct": 0.463,
+   "rel": 1.009,
+   "vol_ratio": 0.96,
+   "dividend": null
+  },
+  {
+   "ticker": "MOWI.OL",
+   "price": 231.2,
+   "prev_close": 228.0,
+   "pct": 1.404,
+   "low_pct": 0.351,
+   "rel": 1.022,
+   "vol_ratio": 1.01,
+   "dividend": null
+  },
+  {
+   "ticker": "FLOW.AS",
+   "price": 23.04,
+   "prev_close": 22.72,
+   "pct": 1.408,
+   "low_pct": -0.088,
+   "rel": 1.027,
+   "vol_ratio": 1.17,
+   "dividend": null
+  },
+  {
+   "ticker": "UNA.AS",
+   "price": 61.38,
+   "prev_close": 60.52,
+   "pct": 1.421,
+   "low_pct": 1.041,
+   "rel": 1.04,
+   "vol_ratio": 0.98,
+   "dividend": null
+  },
+  {
+   "ticker": "RTO.L",
+   "price": 390.1,
+   "prev_close": 384.6,
+   "pct": 1.43,
+   "low_pct": 0.78,
+   "rel": 1.049,
+   "vol_ratio": 0.56,
+   "dividend": null
+  },
+  {
+   "ticker": "N91.L",
+   "price": 162.9,
+   "prev_close": 160.6,
+   "pct": 1.432,
+   "low_pct": -3.487,
+   "rel": 1.051,
+   "vol_ratio": 0.87,
+   "dividend": null
+  },
+  {
+   "ticker": "KNEBV.HE",
+   "price": 61.9,
+   "prev_close": 61.02,
+   "pct": 1.442,
+   "low_pct": -0.557,
+   "rel": 1.061,
+   "vol_ratio": 1.01,
+   "dividend": null
+  },
+  {
+   "ticker": "CCC.L",
+   "price": 4640.0,
+   "prev_close": 4574.0,
+   "pct": 1.443,
+   "low_pct": -2.492,
+   "rel": 1.062,
+   "vol_ratio": 0.46,
+   "dividend": null
+  },
+  {
+   "ticker": "ALTR.LS",
+   "price": 4.2,
+   "prev_close": 4.14,
+   "pct": 1.449,
+   "low_pct": -0.242,
+   "rel": 1.068,
+   "vol_ratio": 0.94,
+   "dividend": null
+  },
+  {
+   "ticker": "ULVR.L",
+   "price": 5108.0,
+   "prev_close": 5035.0,
+   "pct": 1.45,
+   "low_pct": 1.132,
+   "rel": 1.069,
+   "vol_ratio": 0.66,
+   "dividend": null
+  },
+  {
+   "ticker": "CARL-B.CO",
+   "price": 1011.0,
+   "prev_close": 996.4,
+   "pct": 1.465,
+   "low_pct": 0.863,
+   "rel": 1.084,
+   "vol_ratio": 0.84,
+   "dividend": null
+  },
+  {
+   "ticker": "OR.PA",
+   "price": 463.9,
+   "prev_close": 457.2,
+   "pct": 1.465,
+   "low_pct": 0.919,
+   "rel": 1.084,
+   "vol_ratio": 0.84,
+   "dividend": null
+  },
+  {
+   "ticker": "SMWH.L",
+   "price": 345.0,
+   "prev_close": 340.0,
+   "pct": 1.471,
+   "low_pct": -0.235,
+   "rel": 1.089,
+   "vol_ratio": 0.55,
+   "dividend": null
+  },
+  {
+   "ticker": "FRAS.L",
+   "price": 927.0,
+   "prev_close": 913.5,
+   "pct": 1.478,
+   "low_pct": 0.274,
+   "rel": 1.097,
+   "vol_ratio": 0.62,
+   "dividend": null
+  },
+  {
+   "ticker": "KPN.AS",
+   "price": 4.449,
+   "prev_close": 4.384,
+   "pct": 1.483,
+   "low_pct": 0.24,
+   "rel": 1.101,
+   "vol_ratio": 0.74,
+   "dividend": null
+  },
+  {
+   "ticker": "ISS.CO",
+   "price": 314.4,
+   "prev_close": 309.8,
+   "pct": 1.485,
+   "low_pct": 0.839,
+   "rel": 1.104,
+   "vol_ratio": 0.54,
+   "dividend": null
+  },
+  {
+   "ticker": "GIVN.SW",
+   "price": 4233.0,
+   "prev_close": 4171.0,
+   "pct": 1.486,
+   "low_pct": 0.216,
+   "rel": 1.105,
+   "vol_ratio": 0.91,
+   "dividend": null
+  },
+  {
+   "ticker": "BN.PA",
+   "price": 69.3,
+   "prev_close": 68.28,
+   "pct": 1.494,
+   "low_pct": 1.201,
+   "rel": 1.113,
+   "vol_ratio": 0.74,
+   "dividend": null
+  },
+  {
+   "ticker": "IGG.L",
+   "price": 950.0,
+   "prev_close": 936.0,
+   "pct": 1.496,
+   "low_pct": 0.214,
+   "rel": 1.115,
+   "vol_ratio": 0.86,
+   "dividend": null
+  },
+  {
+   "ticker": "CPG.L",
+   "price": 36.93,
+   "prev_close": 36.38,
+   "pct": 1.512,
+   "low_pct": 0.742,
+   "rel": 1.131,
+   "vol_ratio": 0.93,
+   "dividend": null
+  },
+  {
+   "ticker": "AZN.L",
+   "price": 14568.0,
+   "prev_close": 14350.0,
+   "pct": 1.519,
+   "low_pct": 1.463,
+   "rel": 1.138,
+   "vol_ratio": 0.61,
+   "dividend": null
+  },
+  {
+   "ticker": "IHP.L",
+   "price": 365.5,
+   "prev_close": 360.0,
+   "pct": 1.528,
+   "low_pct": -0.556,
+   "rel": 1.147,
+   "vol_ratio": 4.59,
+   "dividend": null
+  },
+  {
+   "ticker": "GFTU.L",
+   "price": 979.5,
+   "prev_close": 964.7,
+   "pct": 1.534,
+   "low_pct": -1.524,
+   "rel": 1.153,
+   "vol_ratio": 2.33,
+   "dividend": null
+  },
+  {
+   "ticker": "ZURN.SW",
+   "price": 661.0,
+   "prev_close": 651.0,
+   "pct": 1.536,
+   "low_pct": -0.768,
+   "rel": 1.155,
+   "vol_ratio": 0.94,
+   "dividend": null
+  },
+  {
+   "ticker": "BMW.DE",
+   "price": 57.4,
+   "prev_close": 56.52,
+   "pct": 1.557,
+   "low_pct": -0.106,
+   "rel": 1.176,
+   "vol_ratio": 1.15,
+   "dividend": null
+  },
+  {
+   "ticker": "FDR.MC",
+   "price": 18.8,
+   "prev_close": 18.51,
+   "pct": 1.567,
+   "low_pct": -0.918,
+   "rel": 1.186,
+   "vol_ratio": 1.43,
+   "dividend": null
+  },
+  {
+   "ticker": "EL.PA",
+   "price": 171.7,
+   "prev_close": 169.05,
+   "pct": 1.568,
+   "low_pct": -0.473,
+   "rel": 1.186,
+   "vol_ratio": 0.86,
+   "dividend": null
+  },
+  {
+   "ticker": "STB.OL",
+   "price": 206.2,
+   "prev_close": 203.0,
+   "pct": 1.576,
+   "low_pct": -0.296,
+   "rel": 1.195,
+   "vol_ratio": 0.79,
+   "dividend": null
+  },
+  {
+   "ticker": "GJF.OL",
+   "price": 290.2,
+   "prev_close": 285.6,
+   "pct": 1.611,
+   "low_pct": 0.28,
+   "rel": 1.229,
+   "vol_ratio": 0.78,
+   "dividend": null
+  },
+  {
+   "ticker": "CPR.MI",
+   "price": 7.176,
+   "prev_close": 7.062,
+   "pct": 1.614,
+   "low_pct": -0.878,
+   "rel": 1.233,
+   "vol_ratio": 1.32,
+   "dividend": null
+  },
+  {
+   "ticker": "INW.MI",
+   "price": 7.545,
+   "prev_close": 7.425,
+   "pct": 1.616,
+   "low_pct": -0.067,
+   "rel": 1.235,
+   "vol_ratio": 1.53,
+   "dividend": null
+  },
+  {
+   "ticker": "ERF.PA",
+   "price": 90.94,
+   "prev_close": 89.48,
+   "pct": 1.632,
+   "low_pct": -0.313,
+   "rel": 1.25,
+   "vol_ratio": 0.99,
+   "dividend": null
+  },
+  {
+   "ticker": "LOTB.BR",
+   "price": 14880.0,
+   "prev_close": 14640.0,
+   "pct": 1.639,
+   "low_pct": -0.273,
+   "rel": 1.258,
+   "vol_ratio": 1.13,
+   "dividend": null
+  },
+  {
+   "ticker": "GALE.SW",
+   "price": 89.25,
+   "prev_close": 87.8,
+   "pct": 1.651,
+   "low_pct": 0.456,
+   "rel": 1.27,
+   "vol_ratio": 0.66,
+   "dividend": null
+  },
+  {
+   "ticker": "AD.AS",
+   "price": 35.68,
+   "prev_close": 35.1,
+   "pct": 1.652,
+   "low_pct": 0.855,
+   "rel": 1.271,
+   "vol_ratio": 0.67,
+   "dividend": null
+  },
+  {
+   "ticker": "COLO-B.CO",
+   "price": 494.2,
+   "prev_close": 486.1,
+   "pct": 1.666,
+   "low_pct": 0.843,
+   "rel": 1.285,
+   "vol_ratio": 0.91,
+   "dividend": null
+  },
+  {
+   "ticker": "CCH.L",
+   "price": 4506.0,
+   "prev_close": 4432.0,
+   "pct": 1.67,
+   "low_pct": 1.083,
+   "rel": 1.288,
+   "vol_ratio": 0.59,
+   "dividend": null
+  },
+  {
+   "ticker": "HFG.L",
+   "price": 721.5,
+   "prev_close": 709.5,
+   "pct": 1.691,
+   "low_pct": -0.846,
+   "rel": 1.31,
+   "vol_ratio": 0.62,
+   "dividend": null
+  },
+  {
+   "ticker": "BARN.SW",
+   "price": 1304.0,
+   "prev_close": 1282.0,
+   "pct": 1.716,
+   "low_pct": 0.702,
+   "rel": 1.335,
+   "vol_ratio": 0.62,
+   "dividend": null
+  },
+  {
+   "ticker": "ACOMO.AS",
+   "price": 23.7,
+   "prev_close": 23.3,
+   "pct": 1.717,
+   "low_pct": 0.429,
+   "rel": 1.336,
+   "vol_ratio": 0.65,
+   "dividend": null
+  },
+  {
+   "ticker": "TRYG.CO",
+   "price": 171.7,
+   "prev_close": 168.8,
+   "pct": 1.718,
+   "low_pct": 0.118,
+   "rel": 1.337,
+   "vol_ratio": 0.83,
+   "dividend": null
+  },
+  {
+   "ticker": "PHIA.AS",
+   "price": 27.76,
+   "prev_close": 27.29,
+   "pct": 1.722,
+   "low_pct": 0.55,
+   "rel": 1.341,
+   "vol_ratio": 0.76,
+   "dividend": null
+  },
+  {
+   "ticker": "AKZA.AS",
+   "price": 67.88,
+   "prev_close": 66.72,
+   "pct": 1.739,
+   "low_pct": -0.21,
+   "rel": 1.357,
+   "vol_ratio": 1.09,
+   "dividend": null
+  },
+  {
+   "ticker": "BATS.L",
+   "price": 4668.0,
+   "prev_close": 4588.0,
+   "pct": 1.744,
+   "low_pct": 1.33,
+   "rel": 1.362,
+   "vol_ratio": 0.73,
+   "dividend": null
+  },
+  {
+   "ticker": "BNZL.L",
+   "price": 3014.0,
+   "prev_close": 2962.0,
+   "pct": 1.756,
+   "low_pct": -0.068,
+   "rel": 1.374,
+   "vol_ratio": 1.92,
+   "dividend": null
+  },
+  {
+   "ticker": "SSPG.L",
+   "price": 179.5,
+   "prev_close": 176.4,
+   "pct": 1.757,
+   "low_pct": -0.17,
+   "rel": 1.376,
+   "vol_ratio": 0.33,
+   "dividend": null
+  },
+  {
+   "ticker": "HIK.L",
+   "price": 1678.0,
+   "prev_close": 1649.0,
+   "pct": 1.759,
+   "low_pct": 0.303,
+   "rel": 1.377,
+   "vol_ratio": 0.78,
+   "dividend": null
+  },
+  {
+   "ticker": "TSCO.L",
+   "price": 551.0,
+   "prev_close": 541.4,
+   "pct": 1.773,
+   "low_pct": 0.628,
+   "rel": 1.392,
+   "vol_ratio": 1.54,
+   "dividend": null
+  },
+  {
+   "ticker": "DEMANT.CO",
+   "price": 355.8,
+   "prev_close": 349.6,
+   "pct": 1.773,
+   "low_pct": -0.686,
+   "rel": 1.392,
+   "vol_ratio": 0.56,
+   "dividend": null
+  },
+  {
+   "ticker": "DGE.L",
+   "price": 2022.0,
+   "prev_close": 1986.0,
+   "pct": 1.813,
+   "low_pct": 1.499,
+   "rel": 1.431,
+   "vol_ratio": 1.53,
+   "dividend": null
+  },
+  {
+   "ticker": "SAMPO.HE",
+   "price": 10.39,
+   "prev_close": 10.205,
+   "pct": 1.813,
+   "low_pct": 0.098,
+   "rel": 1.432,
+   "vol_ratio": 0.88,
+   "dividend": null
+  },
+  {
+   "ticker": "FRE.DE",
+   "price": 53.25,
+   "prev_close": 52.3,
+   "pct": 1.816,
+   "low_pct": 0.784,
+   "rel": 1.435,
+   "vol_ratio": 0.7,
+   "dividend": null
+  },
+  {
+   "ticker": "ZIG.L",
+   "price": 476.0,
+   "prev_close": 467.5,
+   "pct": 1.818,
+   "low_pct": -0.374,
+   "rel": 1.437,
+   "vol_ratio": 1.02,
+   "dividend": null
+  },
+  {
+   "ticker": "ENX.PA",
+   "price": 176.1,
+   "prev_close": 172.9,
+   "pct": 1.851,
+   "low_pct": 0.694,
+   "rel": 1.47,
+   "vol_ratio": 0.84,
+   "dividend": null
+  },
+  {
+   "ticker": "VCT.PA",
+   "price": 65.8,
+   "prev_close": 64.6,
+   "pct": 1.858,
+   "low_pct": -0.155,
+   "rel": 1.476,
+   "vol_ratio": 1.07,
+   "dividend": null
+  },
+  {
+   "ticker": "BTRW.L",
+   "price": 289.9,
+   "prev_close": 284.6,
+   "pct": 1.862,
+   "low_pct": 0.204,
+   "rel": 1.481,
+   "vol_ratio": 0.81,
+   "dividend": null
+  },
+  {
+   "ticker": "PETS.L",
+   "price": 284.0,
+   "prev_close": 278.8,
+   "pct": 1.865,
+   "low_pct": 0.143,
+   "rel": 1.484,
+   "vol_ratio": 0.87,
+   "dividend": null
+  },
+  {
+   "ticker": "LIFCO-B.ST",
+   "price": 294.2,
+   "prev_close": 288.8,
+   "pct": 1.87,
+   "low_pct": -0.762,
+   "rel": 1.489,
+   "vol_ratio": 0.59,
+   "dividend": null
+  },
+  {
+   "ticker": "AZN.ST",
+   "price": 1967.0,
+   "prev_close": 1930.5,
+   "pct": 1.891,
+   "low_pct": 1.554,
+   "rel": 1.51,
+   "vol_ratio": 1.46,
+   "dividend": null
+  },
+  {
+   "ticker": "SVS.L",
+   "price": 1074.0,
+   "prev_close": 1054.0,
+   "pct": 1.898,
+   "low_pct": 0.088,
+   "rel": 1.516,
+   "vol_ratio": 0.57,
+   "dividend": null
+  },
+  {
+   "ticker": "BRNL.AS",
+   "price": 6.85,
+   "prev_close": 6.72,
+   "pct": 1.935,
+   "low_pct": -0.298,
+   "rel": 1.553,
+   "vol_ratio": 0.51,
+   "dividend": null
+  },
+  {
+   "ticker": "NOVN.SW",
+   "price": 133.3,
+   "prev_close": 130.76,
+   "pct": 1.942,
+   "low_pct": 1.117,
+   "rel": 1.561,
+   "vol_ratio": 0.92,
+   "dividend": null
+  },
+  {
+   "ticker": "HSX.L",
+   "price": 2002.0,
+   "prev_close": 1963.0,
+   "pct": 1.987,
+   "low_pct": -0.255,
+   "rel": 1.606,
+   "vol_ratio": 1.04,
+   "dividend": null
+  },
+  {
+   "ticker": "RI.PA",
+   "price": 71.3,
+   "prev_close": 69.9,
+   "pct": 2.003,
+   "low_pct": 0.916,
+   "rel": 1.622,
+   "vol_ratio": 0.86,
+   "dividend": null
+  },
+  {
+   "ticker": "ORNBV.HE",
+   "price": 106.9,
+   "prev_close": 104.8,
+   "pct": 2.004,
+   "low_pct": 0.477,
+   "rel": 1.623,
+   "vol_ratio": 1.25,
+   "dividend": null
+  },
+  {
+   "ticker": "PROX.BR",
+   "price": 6.315,
+   "prev_close": 6.19,
+   "pct": 2.019,
+   "low_pct": 0.565,
+   "rel": 1.638,
+   "vol_ratio": 0.68,
+   "dividend": null
+  },
+  {
+   "ticker": "PUB.PA",
+   "price": 105.65,
+   "prev_close": 103.55,
+   "pct": 2.028,
+   "low_pct": 0.628,
+   "rel": 1.647,
+   "vol_ratio": 1.19,
+   "dividend": null
+  },
+  {
+   "ticker": "RBREW.CO",
+   "price": 503.0,
+   "prev_close": 493.0,
+   "pct": 2.028,
+   "low_pct": 0.609,
+   "rel": 1.647,
+   "vol_ratio": 0.73,
+   "dividend": null
+  },
+  {
+   "ticker": "ADM.L",
+   "price": 4072.0,
+   "prev_close": 3990.0,
+   "pct": 2.055,
+   "low_pct": 0.351,
+   "rel": 1.674,
+   "vol_ratio": 0.7,
+   "dividend": null
+  },
+  {
+   "ticker": "MAB.L",
+   "price": 297.0,
+   "prev_close": 291.0,
+   "pct": 2.062,
+   "low_pct": -0.007,
+   "rel": 1.681,
+   "vol_ratio": 0.55,
+   "dividend": null
+  },
+  {
+   "ticker": "RACE.MI",
+   "price": 375.4,
+   "prev_close": 367.8,
+   "pct": 2.066,
+   "low_pct": 0.218,
+   "rel": 1.685,
+   "vol_ratio": 0.84,
+   "dividend": null
+  },
+  {
+   "ticker": "GRG.L",
+   "price": 2254.0,
+   "prev_close": 2208.0,
+   "pct": 2.083,
+   "low_pct": 0.0,
+   "rel": 1.702,
+   "vol_ratio": 0.45,
+   "dividend": null
+  },
+  {
+   "ticker": "FME.DE",
+   "price": 38.09,
+   "prev_close": 37.29,
+   "pct": 2.145,
+   "low_pct": 0.188,
+   "rel": 1.764,
+   "vol_ratio": 0.75,
+   "dividend": null
+  },
+  {
+   "ticker": "HEI.DE",
+   "price": 189.55,
+   "prev_close": 185.55,
+   "pct": 2.156,
+   "low_pct": -0.027,
+   "rel": 1.775,
+   "vol_ratio": 0.72,
+   "dividend": null
+  },
+  {
+   "ticker": "GL9.IR",
+   "price": 18.42,
+   "prev_close": 18.03,
+   "pct": 2.163,
+   "low_pct": -0.444,
+   "rel": 1.782,
+   "vol_ratio": 0.3,
+   "dividend": null
+  },
+  {
+   "ticker": "SHL.DE",
+   "price": 44.62,
+   "prev_close": 43.67,
+   "pct": 2.175,
+   "low_pct": -0.16,
+   "rel": 1.794,
+   "vol_ratio": 0.92,
+   "dividend": null
+  },
+  {
+   "ticker": "CTEC.L",
+   "price": 285.2,
+   "prev_close": 279.0,
+   "pct": 2.222,
+   "low_pct": 0.645,
+   "rel": 1.841,
+   "vol_ratio": 0.69,
+   "dividend": null
+  },
+  {
+   "ticker": "LSEG.L",
+   "price": 10560.0,
+   "prev_close": 10330.0,
+   "pct": 2.227,
+   "low_pct": 0.339,
+   "rel": 1.845,
+   "vol_ratio": 1.05,
+   "dividend": null
+  },
+  {
+   "ticker": "WIX.L",
+   "price": 227.5,
+   "prev_close": 222.5,
+   "pct": 2.247,
+   "low_pct": -0.449,
+   "rel": 1.866,
+   "vol_ratio": 0.78,
+   "dividend": null
+  },
+  {
+   "ticker": "SCT.L",
+   "price": 1681.0,
+   "prev_close": 1644.0,
+   "pct": 2.251,
+   "low_pct": -0.912,
+   "rel": 1.869,
+   "vol_ratio": 0.76,
+   "dividend": null
+  },
+  {
+   "ticker": "AUTO.L",
+   "price": 555.4,
+   "prev_close": 543.0,
+   "pct": 2.284,
+   "low_pct": 0.737,
+   "rel": 1.902,
+   "vol_ratio": 0.61,
+   "dividend": null
+  },
+  {
+   "ticker": "BT-A.L",
+   "price": 209.0,
+   "prev_close": 204.3,
+   "pct": 2.301,
+   "low_pct": 0.441,
+   "rel": 1.919,
+   "vol_ratio": 0.88,
+   "dividend": null
+  },
+  {
+   "ticker": "XPS.L",
+   "price": 353.0,
+   "prev_close": 345.0,
+   "pct": 2.319,
+   "low_pct": -4.928,
+   "rel": 1.938,
+   "vol_ratio": 0.45,
+   "dividend": null
+  },
+  {
+   "ticker": "DOM.L",
+   "price": 227.8,
+   "prev_close": 222.6,
+   "pct": 2.336,
+   "low_pct": -0.27,
+   "rel": 1.955,
+   "vol_ratio": 0.66,
+   "dividend": null
+  },
+  {
+   "ticker": "ROVI.MC",
+   "price": 65.3,
+   "prev_close": 63.8,
+   "pct": 2.351,
+   "low_pct": -0.235,
+   "rel": 1.97,
+   "vol_ratio": 0.7,
+   "dividend": null
+  },
+  {
+   "ticker": "NOS.LS",
+   "price": 6.04,
+   "prev_close": 5.9,
+   "pct": 2.373,
+   "low_pct": -0.085,
+   "rel": 1.992,
+   "vol_ratio": 0.95,
+   "dividend": null
+  },
+  {
+   "ticker": "UCB.BR",
+   "price": 310.4,
+   "prev_close": 303.0,
+   "pct": 2.442,
+   "low_pct": 1.782,
+   "rel": 2.061,
+   "vol_ratio": 0.87,
+   "dividend": null
+  },
+  {
+   "ticker": "PSON.L",
+   "price": 1293.0,
+   "prev_close": 1262.0,
+   "pct": 2.456,
+   "low_pct": 1.189,
+   "rel": 2.075,
+   "vol_ratio": 0.79,
+   "dividend": null
+  },
+  {
+   "ticker": "SN.L",
+   "price": 1214.0,
+   "prev_close": 1184.5,
+   "pct": 2.491,
+   "low_pct": 1.224,
+   "rel": 2.109,
+   "vol_ratio": 0.92,
+   "dividend": null
+  },
+  {
+   "ticker": "DB1.DE",
+   "price": 318.3,
+   "prev_close": 310.4,
+   "pct": 2.545,
+   "low_pct": 0.644,
+   "rel": 2.164,
+   "vol_ratio": 0.96,
+   "dividend": null
+  },
+  {
+   "ticker": "PPH.L",
+   "price": 1604.0,
+   "prev_close": 1562.0,
+   "pct": 2.689,
+   "low_pct": 0.135,
+   "rel": 2.308,
+   "vol_ratio": 0.7,
+   "dividend": null
+  },
+  {
+   "ticker": "SGE.L",
+   "price": 1162.5,
+   "prev_close": 1132.0,
+   "pct": 2.694,
+   "low_pct": 0.0,
+   "rel": 2.313,
+   "vol_ratio": 1.42,
+   "dividend": null
+  },
+  {
+   "ticker": "SAP.DE",
+   "price": 191.06,
+   "prev_close": 186.02,
+   "pct": 2.709,
+   "low_pct": 0.839,
+   "rel": 2.328,
+   "vol_ratio": 0.85,
+   "dividend": null
+  },
+  {
+   "ticker": "KRZ.IR",
+   "price": 109.3,
+   "prev_close": 106.4,
+   "pct": 2.726,
+   "low_pct": 0.658,
+   "rel": 2.344,
+   "vol_ratio": 0.88,
+   "dividend": null
+  },
+  {
+   "ticker": "RCO.PA",
+   "price": 59.85,
+   "prev_close": 58.2,
+   "pct": 2.835,
+   "low_pct": -0.086,
+   "rel": 2.454,
+   "vol_ratio": 1.26,
+   "dividend": null
+  },
+  {
+   "ticker": "G24.DE",
+   "price": 88.0,
+   "prev_close": 85.55,
+   "pct": 2.864,
+   "low_pct": 0.468,
+   "rel": 2.483,
+   "vol_ratio": 1.42,
+   "dividend": null
+  },
+  {
+   "ticker": "FFARM.AS",
+   "price": 6.29,
+   "prev_close": 6.11,
+   "pct": 2.946,
+   "low_pct": -0.655,
+   "rel": 2.565,
+   "vol_ratio": 1.24,
+   "dividend": null
+  },
+  {
+   "ticker": "WIHL.ST",
+   "price": 79.1,
+   "prev_close": 76.8,
+   "pct": 2.995,
+   "low_pct": 0.586,
+   "rel": 2.614,
+   "vol_ratio": 1.83,
+   "dividend": null
+  },
+  {
+   "ticker": "RMV.L",
+   "price": 550.0,
+   "prev_close": 533.4,
+   "pct": 3.112,
+   "low_pct": -0.112,
+   "rel": 2.731,
+   "vol_ratio": 0.71,
+   "dividend": null
+  },
+  {
+   "ticker": "ALC.SW",
+   "price": 65.82,
+   "prev_close": 63.8,
+   "pct": 3.166,
+   "low_pct": 1.097,
+   "rel": 2.785,
+   "vol_ratio": 0.79,
+   "dividend": null
+  },
+  {
+   "ticker": "DIA.MC",
+   "price": 48.9,
+   "prev_close": 47.35,
+   "pct": 3.274,
+   "low_pct": -1.267,
+   "rel": 2.892,
+   "vol_ratio": 1.1,
+   "dividend": null
+  },
+  {
+   "ticker": "ELI.BR",
+   "price": 143.3,
+   "prev_close": 138.5,
+   "pct": 3.466,
+   "low_pct": -0.289,
+   "rel": 3.085,
+   "vol_ratio": 7.06,
+   "dividend": null
+  },
+  {
+   "ticker": "EXPN.L",
+   "price": 3247.0,
+   "prev_close": 3136.0,
+   "pct": 3.54,
+   "low_pct": 1.18,
+   "rel": 3.158,
+   "vol_ratio": 1.39,
+   "dividend": null
+  },
+  {
+   "ticker": "WKL.AS",
+   "price": 91.94,
+   "prev_close": 88.3,
+   "pct": 4.122,
+   "low_pct": 1.042,
+   "rel": 3.741,
+   "vol_ratio": 1.16,
+   "dividend": null
+  },
+  {
+   "ticker": "CAP.PA",
+   "price": 127.85,
+   "prev_close": 122.6,
+   "pct": 4.282,
+   "low_pct": 1.713,
+   "rel": 3.901,
+   "vol_ratio": 1.13,
+   "dividend": null
+  },
+  {
+   "ticker": "AJB.L",
+   "price": 611.0,
+   "prev_close": 585.0,
+   "pct": 4.444,
+   "low_pct": -0.342,
+   "rel": 4.063,
+   "vol_ratio": 3.0,
+   "dividend": null
+  },
+  {
+   "ticker": "REL.L",
+   "price": 3241.0,
+   "prev_close": 3099.0,
+   "pct": 4.582,
+   "low_pct": 1.71,
+   "rel": 4.201,
+   "vol_ratio": 0.86,
+   "dividend": null
+  },
+  {
+   "ticker": "REN.AS",
+   "price": 38.92,
+   "prev_close": 37.12,
+   "pct": 4.849,
+   "low_pct": 1.994,
+   "rel": 4.468,
+   "vol_ratio": 1.35,
+   "dividend": null
+  }
+ ]
+}
